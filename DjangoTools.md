@@ -1,0 +1,2 @@
+<https://github.com/mbi/django-rosetta> for [translation](https://docs.djangoproject.com/en/dev/topics/i18n/translation/)
+<https://github.com/cobrateam/splinter> and <https://github.com/olegpidsadnyi/pytest-bdd> for acceptance tests
