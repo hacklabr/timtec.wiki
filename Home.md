@@ -1,3 +1,3 @@
-Welcome to the timtec wiki!
+Welcome to the wiki!
 
-[django-tools]
+[[DjangoTools]]
