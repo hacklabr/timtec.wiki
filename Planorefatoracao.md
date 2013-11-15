@@ -7,6 +7,12 @@
 * tarefas no github
 * datas de entrega
 * ata de reuniões
+* angular 1.2 stable \o/
+* migrar para usar o django release candidate (e não mais github)
+* tirar outras coisas de repos github se possivel
+* font awesome 4
+* bootstrap 3.0.2
+* usar bower para não precisar ter toneladas de código que não é nosso no repo
 
 ## metricas
 * remover todos onclick
