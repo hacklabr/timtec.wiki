@@ -35,12 +35,14 @@
 
 
 ## Servidores
-
-* testes mais completos antes deploy
-** coleta mensagens e ve se falta tradução
-** collectstatic e testa num browser e ve se tem erros
 * salvar confs dos servers em algum git
 * nosso proprio sentry e server de acompanhamento de servidor
 * desligar o travis
 * ambiente dev de novo (usando postgresql)
 * copiar base prod para staging
+
+### pre deploy
+* coleta mensagens e ver se falta tradução
+* collectstatic e testar num browser e ver se tem erros
+
+
