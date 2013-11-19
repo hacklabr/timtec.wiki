@@ -13,6 +13,7 @@
 * font awesome 4
 * bootstrap 3.0.2
 * usar bower para não precisar ter toneladas de código que não é nosso no repo
+* gerar o map dos js no pipeline e colocar um md5 não cachear js
 
 ## metricas
 * remover todos onclick
