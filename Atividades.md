@@ -1,7 +1,9 @@
 # Documentação do formato de dados das atividades
 
+## Relacionamento
 // type
 relationship
+
 
 // data
 {
@@ -20,7 +22,6 @@ relationship
   ]
 }
 
-
 // expected
 [
   3,
@@ -29,7 +30,10 @@ relationship
   2
 ]
 
-// trueorfalse
+## Verdadeiro ou Falso
+// type
+trueorfalse
+
 
 //data
 {
@@ -42,6 +46,7 @@ relationship
   "question":"Marque verdadeiro ou falso para as afirma\u00e7\u00f5es abaixo"
 }
 
+
 //expected
 [
   true,
@@ -50,8 +55,11 @@ relationship
   true
 ]
 
+## Multipla Escolha
+
 //type
 multiplechoice
+
 
 //data
 {
@@ -64,6 +72,7 @@ multiplechoice
   ]
 }
 
+
 //expected
 [
   true,
@@ -72,7 +81,7 @@ multiplechoice
   false
 ]
 
-
+## Escolha Simples
 //type
 simplechoice
 
@@ -90,14 +99,16 @@ simplechoice
 //expected
 3
 
-
+## Editor HTML5
 //type
 html5
+
 
 //data
 {
   "data":"<b>oi mundo</b>"
 }
+
 
 //expected
 {
