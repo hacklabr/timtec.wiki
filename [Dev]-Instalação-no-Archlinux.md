@@ -20,7 +20,7 @@
     sudo systemctl start postgresql
 
     sudo su - postgres -c "initdb --locale pt_BR.UTF-8 -D '/var/lib/postgres/data'"
-    sudo su - postgres -c "createuser $USER"
+    sudo su - postgres -c "createuser -d $USER"
     sudo su - postgres -c "createdb --owner=$USER timtec"
 
 
