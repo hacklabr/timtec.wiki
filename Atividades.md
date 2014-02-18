@@ -122,23 +122,20 @@ html5
 
 **data**:
 
-{
-  "data": [
-    {
-      "name": "index.php",
-      "index": 0,
-      "content": "<?php echo "Hello, world" ?>",
-      "editable": true
-    },
-    {
-      "name": "file.php",
-      "index": 1,
-      "content": "<?php echo 3 + 3 ?>",
-      "editable": true
-    } 
-  ]
-}
-
+[
+  {
+    "name": "index.php",
+    "index": 0,
+    "content": "<?php echo 'Hello, world' ?>",
+    "editable": true
+  },
+  {
+    "name": "file.php",
+    "index": 1,
+    "content": "<?php echo 3 + 3 ?>",
+    "editable": true
+  } 
+]
 **expected**:
 
 { 
