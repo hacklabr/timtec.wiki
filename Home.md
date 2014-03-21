@@ -9,3 +9,5 @@ Welcome to the wiki!
 [[Atividades]]
 
 [[Aula]]
+
+[[ [Dev] Instalação no Archlinux]]
