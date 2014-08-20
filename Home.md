@@ -1,6 +1,6 @@
 Bem vindo ao wiki do TIM Tec
 
-[[Home-en] English version]
+[English version](Home-en)
 
 [[DjangoTools]]
 
