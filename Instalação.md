@@ -59,7 +59,3 @@ Agora vamos instalar as dependências:
 Finalmente, vamos configurar o ambiente de produção
 
 `make create-production`
-
-## Debian 7
-
-Em andamento
