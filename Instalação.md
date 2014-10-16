@@ -9,53 +9,53 @@ Sugerimos que o usuário usado para fazer a instalação não seja o root. Aqui,
 
 Dentro da home do usuário, primeiro vamos clonar o repositório
 
-`git clone https://github.com/hacklabr/timtec.git`
+    git clone https://github.com/hacklabr/timtec.git
 
 ### Dependências
 Primeiro, vamos instalar as dependências:
 
-`sudo apt-get update`
-`sudo apt-get install -y libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv nodejs npm`
+    sudo apt-get update
+    sudo apt-get install -y libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv nodejs npm
 
 Diferente de todas as outras distrubuições, o ubuntu usa o node como nodejs, então vamos criar o link simbólico abaixo para torná-lo compatível com nossos scripts:
 
-`sudo ln -s /usr/bin/nodejs /usr/local/bin/node`
+    sudo ln -s /usr/bin/nodejs /usr/local/bin/node
 
 ### Banco de dados
 Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relacionais.
 
-sudo apt-get install -y postgresql
-sudo su - postgres -c "createuser -d timtec-production"
-createdb timtec-production
+    sudo apt-get install -y postgresql
+    sudo su - postgres -c "createuser -d timtec-production"
+    createdb timtec-production
 
 ### Servidor web e de aplicação
-sudo apt-get install -y nginx uwsgi
+    sudo apt-get install -y nginx uwsgi
 
 Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade:
 
-`sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/`
-`sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini`
+    sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
+    sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
 
-`sudo cp timtec/scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production`
-`sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production`
-`sudo nginx -s reload`
+    sudo cp timtec/scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
+    sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production
+    sudo nginx -s reload
 
 ### Ambiente virtual python e dependências de javascript
 
 Faça uma cópia do arquivos de configuração para fora do repositório. Neste arquivo devem ser cofigurados chaves privadas, senhas e outras informações sensíveis.
 
-`cp -a timtec/timtec/settings_local_production.py settings_production.py`
+    cp -a timtec/timtec/settings_local_production.py settings_production.py
 
 Em seguida, vamos criar o ambiente virtual python:
 
-`virtualenv timtec-env`
-`source timtec-env/bin/activate`
+    virtualenv timtec-env
+    source timtec-env/bin/activate
 
 Agora vamos instalar as dependências:
 
-`cd timtec`
-`make`
+    cd timtec
+    make
 
 Finalmente, vamos configurar o ambiente de produção
 
-`make create-production`
+    make create-production
