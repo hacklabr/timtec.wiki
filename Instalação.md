@@ -1,6 +1,6 @@
 # Instalação
 
-## Ubuntu 14.04
+## Linux
 Para usar o TIM Tec em produção sugerimos uma arquitetura usando o nginx como servidor web e o [uwsgi](https://uwsgi-docs.readthedocs.org/en/latest/) como proxy.
 
 Na pasta scripts, há um shell scritp que executa exatamente os passos a seguir. Se tiver pressa, olhe os scripts bootstrap-ubuntu.sh e production-ubuntu.sh.
@@ -11,6 +11,7 @@ Dentro da home do usuário, primeiro vamos clonar o repositório
 
     git clone https://github.com/hacklabr/timtec.git
 
+## Ubuntu 14.04
 ### Dependências
 Primeiro, vamos instalar as dependências:
 
@@ -59,3 +60,30 @@ Agora vamos instalar as dependências:
 Finalmente, vamos configurar o ambiente de produção
 
     make create-production
+
+
+## Debian 7.7
+### Dependências
+Primeiro, vamos instalar as dependências. Como root:
+
+    apt-get update
+    apt-get install -y libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv
+
+
+Em seguida, vamos instalar o nodejs e o npm (mais instruções aqui: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions):
+
+    apt-get curl
+    curl -sL https://deb.nodesource.com/setup | bash -
+    apt-get install nodejs
+
+### Banco de dados
+Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relacionais. Troque o nome "timtec-production" para o mesmo nome do usuário que você estiver usando.
+
+    # como root
+    apt-get install -y postgresql
+    su - postgres -c "createuser -d timtec-production"
+    # Você deve estar como usuário que vai executar o timtec na produção
+    su - timtec-production
+    createdb timtec-production
+    # Em seguida, volte a ser root:
+    exit
