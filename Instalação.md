@@ -85,6 +85,7 @@ Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesm
     # Apague o arquivo de configuração padrão do nginx
     sudo rm /etc/nginx/sites-enabled/default
     sudo nginx -s reload
+    # se o nginx não estiver rodando, execute: sudo service nginx start
 
 Em seguida, edite o arquivo de configuração do nginx e do django para colocar seu domínio. No caso do arquivo do django, você deve editar o arquivo /home/timtec-production/settings_production.py, procurar a variável ALLOWED_HOSTS e definir lá seu domínio. Somente os domínios listados nesta variável conseguirão acessar a aplicação django (se quiser acessar local, é preciso adicionar o localhost nesta variável).
 
