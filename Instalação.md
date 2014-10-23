@@ -76,11 +76,11 @@ Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem o
 
 Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade (os comando abaixo pressupões que você está no diretórios do timtec, ex: /home/timtec-production/timtec):
 
-    sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
+    sudo cp scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
     sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
     sudo service uwsgi start
 
-    sudo cp timtec/scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
+    sudo cp scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
     sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production
     # Apague o arquivo de configuração padrão do nginx
     sudo rm /etc/nginx/sites-enabled/default
