@@ -78,35 +78,20 @@ Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesm
 
     sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
     sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
+    sudo service uwsgi start
 
     sudo cp timtec/scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
     sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production
+    # Apague o arquivo de configuração padrão do nginx
+    sudo rm /etc/nginx/sites-enabled/default
     sudo nginx -s reload
 
+Em seguida, edite o arquivo de configuração do nginx e do django para colocar seu domínio. No caso do arquivo do django, você deve editar o arquivo /home/timtec-production/settings_production.py, procurar a variável ALLOWED_HOSTS e definir lá seu domínio. Somente os domínios listados nesta variável conseguirão acessar a aplicação django (se quiser acessar local, é preciso adicionar o localhost nesta variável).
 
+Depois de alterar o arquivo settings_production.py, no diretório da aplicação:
 
+    make update-production
 
+No caso do nginx, após alterar os arquivos de configuração, você deve executar:
 
-
-
-### Banco de dados
-Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relacionais. Troque o nome "timtec-production" para o mesmo nome do usuário que você estiver usando.
-
-    # como root
-    apt-get install -y postgresql
-    su - postgres -c "createuser -d timtec-production"
-    # Você deve estar como usuário que vai executar o timtec na produção
-    su - timtec-production
-    createdb timtec-production
-    # Em seguida, volte a ser root:
-    exit
-
-### Ambiente virtual python e dependências de javascript
-
-    
-Faça uma cópia do arquivos de configuração para fora do repositório. Neste arquivo devem ser cofigurados chaves privadas, senhas e outras informações sensíveis.
-
-    cp -a timtec/timtec/settings_local_production.py settings_production.py
-
-
-
+    sudo nginx -s reload
