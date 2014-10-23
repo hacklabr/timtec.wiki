@@ -72,9 +72,9 @@ Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem o
    
 
 ### Servidor web e de aplicação
-    sudo apt-get install -y nginx uwsgi
+    sudo apt-get install -y nginx uwsgi  uwsgi-plugin-python
 
-Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade:
+Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade (os comando abaixo pressupões que você está no diretórios do timtec, ex: /home/timtec-production/timtec):
 
     sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
     sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
@@ -85,24 +85,6 @@ Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesm
 
 
 
-
-## Debian 7.7
-
-### Configurando usuário da aplicação
-
-Vamos instalar e configurar o sudo (https://wiki.debian.org/sudo)
-    apt-get install sudo
-    adduser timtec-production sudo
-
-    su - timtec-production
-    sudo apt-get install git
-    git clone https://github.com/hacklabr/timtec.git
-
-### Dependências
-Primeiro, vamos instalar as dependências. Como root:
-
-    apt-get update
-    apt-get install -y libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv
 
 
 
@@ -126,29 +108,5 @@ Faça uma cópia do arquivos de configuração para fora do repositório. Neste 
 
     cp -a timtec/timtec/settings_local_production.py settings_production.py
 
-Em seguida, vamos criar o ambiente virtual python:
 
-    virtualenv timtec-env
-    source timtec-env/bin/activate
-
-Agora vamos instalar as dependências:
-
-    cd timtec
-    make
-
-Finalmente, vamos configurar o ambiente de produção
-
-    make create-production
-
-### Servidor web e de aplicação
-    sudo apt-get install -y nginx uwsgi uwsgi-plugin-python
-
-Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade (os comando abaixo pressupões que você está no diretórios do timtec, ex: /home/timtec-production/timtec):
-
-    sudo cp scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
-    sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
-
-    sudo cp scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
-    sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production
-    sudo nginx -s reload
 
