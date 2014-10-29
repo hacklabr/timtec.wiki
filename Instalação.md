@@ -47,7 +47,7 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
 
 Faça uma cópia do arquivos de configuração para fora do repositório. Neste arquivo devem ser configurados chaves privadas, senhas e outras informações sensíveis.
 
-    cp -a timtec/timtec/settings_local_production.py settings_production.py
+    cp -a timtec/settings_local_production.py ../settings_production.py
 
 Em seguida, vamos criar o ambiente virtual python e instalar as dependências do python e do nodejs. O comando abaixo automatiza todo este processo, mas deixamos abaixo a opção manual.
 
