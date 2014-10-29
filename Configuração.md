@@ -54,3 +54,5 @@ A Variável [ALLOWED_HOSTS](https://docs.djangoproject.com/en/1.6/ref/settings/#
 ## Configurações de email
 
 Definidas principalmente pela variável [EMAIL_BACKEND](https://docs.djangoproject.com/en/1.6/ref/settings/#email-backend). Verifique a documentação do django sobre envio de emails para maiores detalhes: https://docs.djangoproject.com/en/1.6/topics/email/#email-backends
+
+Caso a configuração de email esteja incorreta, ocorrerá um erro durante a criação de usuário.
