@@ -45,7 +45,7 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
 
 ### Ambiente virtual python e dependências de javascript
 
-Faça uma cópia do arquivos de configuração para fora do repositório. Neste arquivo devem ser configurados chaves privadas, senhas e outras informações sensíveis.
+Faça uma cópia do arquivos de configuração para fora do repositório. Neste arquivo devem ser configurados chaves privadas, senhas e outras informações sensíveis. Na raiz da aplicação, execute:
 
     cp -a timtec/settings_local_production.py ../settings_production.py
 
