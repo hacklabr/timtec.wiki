@@ -1,3 +1,14 @@
+# Dados iniciais
+Para carregar os dados inicias, com o ambiente virtual ativado, execute:
+
+`./manage.py loaddata initial`
+
+Em seguida, para definir a senha do administrador, execute:
+
+`./manage.py changepassword admin`
+
+Feito isso, você poderá acessar a [interface admin do django](https://docs.djangoproject.com/en/1.6/ref/contrib/admin/) pelo endereço <domínio>/django/admin
+
 # Configuração
 
 A configuração se dá basicamente usando as variáveis definidas no módulo [settings do django](https://docs.djangoproject.com/en/1.6/ref/settings/). No caso do TIM Tec, temos um arquivo settings_production.py que fica for do repositório, para que ele não seja sobrescrito quando a plataforma for atualizada. Isolamos neste módulo python as variáveis relevantes de configuração, pois o módulo settings define várias questões sobre o projeto django, como as apps django usadas.
@@ -12,7 +23,7 @@ Segue abaixo a descrição de cada variável.
 
 ## Tema
 
-Defini o tema do TIM Tec. Atualmente temos 3 temas:
+Defini`` o tema do TIM Tec. Atualmente temos 3 temas:
 
 * default: tema neutro, padrão do software
 * timtec: tema usado em timtec.com.br
@@ -32,10 +43,14 @@ Para configurar a autenticação via facebook, é preciso criar uma app no faceb
 
 ## Domínios permitidos
 
-A Variável ALLOWED_HOSTS define para quais domínios a aplicação vai aceitar conexões (requets). Ex.:
+A Variável [ALLOWED_HOSTS](https://docs.djangoproject.com/en/1.6/ref/settings/#allowed-hosts) define para quais domínios a aplicação vai aceitar conexões (requets). Ex.:
 
 `ALLOWED_HOSTS = [
     'localhost',
     'timtec.com.br',
     '.timtec.com.br',
 ]`
+
+## Configurações de email
+
+Definidas principalmente pela variável [EMAIL_BACKEND](https://docs.djangoproject.com/en/1.6/ref/settings/#email-backend). Verifique a documentação do django sobre envio de emails para maiores detalhes: https://docs.djangoproject.com/en/1.6/topics/email/#email-backends
