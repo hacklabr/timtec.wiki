@@ -10,7 +10,7 @@ Se você for um usuário avançado, arquivo settings.py contendo a maioria das d
 
 Segue abaixo a descrição de cada variável.
 
-## TIMTEC_THEME
+## Tema
 
 Defini o tema do TIM Tec. Atualmente temos 3 temas:
 
@@ -20,10 +20,22 @@ Defini o tema do TIM Tec. Atualmente temos 3 temas:
 
 Basta colocar o valor de uma destas 3 strings acima na variável TIMTEC_THEME, ex:
 
-`TIMTEC_THEME` = 'default'
+`TIMTEC_THEME = 'default'`
 
-# django-allauth
+## Autenticação
 
-O django-allauth é usado para implementar a autenticação, e ele possui alguma variável de configuração.
+O django-allauth é usado para implementar a autenticação, e ele possui algumas variáveis de configuração. Ele é usado para configurar a autenticação usando o facebook.
 
 Você pode verificar as variáveis suportadas em: https://readthedocs.org/projects/django-allauth/
+
+Para configurar a autenticação via facebook, é preciso criar uma app no facebook, que possui documentação própria aqui: https://developers.facebook.com/docs/javascript
+
+## Domínios permitidos
+
+A Variável ALLOWED_HOSTS define para quais domínios a aplicação vai aceitar conexões (requets). Ex.:
+
+`ALLOWED_HOSTS = [
+    'localhost',
+    'timtec.com.br',
+    '.timtec.com.br',
+]`
