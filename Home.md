@@ -4,6 +4,7 @@ Bem vindo ao wiki do TIM Tec
 
 [[Instalação]]
 
+[[Configuração]]
 
 [[DjangoTools]]
 
