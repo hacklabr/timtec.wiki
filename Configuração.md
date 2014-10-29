@@ -1,5 +1,5 @@
 # Dados iniciais
-Para carregar os dados inicias, com o ambiente virtual ativado, execute:
+Para carregar os dados inicias, com o ambiente virtual ativado e no diretório raiz da aplicação, execute:
 
 `./manage.py loaddata initial`
 
