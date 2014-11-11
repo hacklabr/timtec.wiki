@@ -1,3 +1,3 @@
-[[Instalation]]
+[[Install]]
 
-[[Configuration]]
+[[Config]]
