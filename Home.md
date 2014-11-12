@@ -14,4 +14,6 @@ Bem vindo ao wiki do TIM Tec
 
 [[Aula]]
 
+[[Papeis de Usuários]]
+
 [[ [Dev] Instalação no Archlinux]]
