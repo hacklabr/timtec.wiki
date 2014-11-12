@@ -17,8 +17,9 @@ Download and install Git:
 
     sudo apt-get -y install git
 
-Then clone the GIT repository for Tim Tec:  
-git clone https://github.com/hacklabr/timtec.git
+Then clone the GIT repository for Tim Tec:
+
+    git clone https://github.com/hacklabr/timtec.git
 
 ##Dependencies
 
