@@ -28,7 +28,7 @@ First, download Tim Tec’s dependencies:
     sudo apt-get install -y git libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv
 
 ##Installing Nodejs
-For more information please refer to the following link: [installing node.js via package manager on Debian and Ubuntu based distributions] (https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
+For more information please refer to the following link: [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ##Ubuntu
 
