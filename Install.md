@@ -1,0 +1,93 @@
+#About Tim Tec
+Tim Tec is a platform for Massive Open Online Courses (MOOC). It is developed as an open source software, allowing any institution to use it and change its code.
+
+
+##Installation Guide
+This installation guide was based on Ubuntu 14.04 (trusty tar). However, other Linux versions can be used.  
+It is recommended to run Tim Tec using NGINX as a web server and [uwsgi](https://uwsgi-docs.readthedocs.org/en/latest/) as proxy.  
+This guide will follow a step-by-step installation. However, in Tim Tec’s GIT Repository, inside the folder “scripts”, there are two shell scripts: bootstrap-ubuntu.sh e production-ubuntu.sh. These scripts will execute the same steps described below.  
+It is strongly suggested that the user performing the installation is not the root user. This guide will be performed using a new user: **timtec-production**. Should another user install Tim Tec, replace the user name on the commands bellow, when required.  
+Also, both scripts use **timtec-production** as the user who will execute the proxy (uwsgi). Should another user run the scripts, open the file Makefile and change the user name on it.  
+Please note that the user performing the installation must have sudo permissions.
+
+##Install Git
+
+Git is a system for revision control and source code management. GitHub, a web based Git repository, hosts Tim Tec’s source code. Therefore, in order to download Tim Tec, you will also need Git.  
+Download and install Git:
+
+    sudo apt-get -y install git
+
+Then clone the GIT repository for Tim Tec:  
+git clone https://github.com/hacklabr/timtec.git
+
+##Dependencies
+
+First, download Tim Tec’s dependencies:
+
+    sudo apt-get update 
+    sudo apt-get install -y git libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv
+
+##Installing Nodejs
+For more information please refer to the following link: [installing node.js via package manager on Debian and Ubuntu based distributions] (https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
+
+##Ubuntu
+
+    sudo apt-get update
+
+It is important to notice that Ubuntu use node as nodejs, so in order to guaranty Time Tec’s scripts compatibility with Ubuntu, it is necessary to create the following link:  
+
+    sudo ln -s /usr/bin/nodejs /usr/local/bin/node
+
+##Debian
+
+    apt-get curl
+    curl -sL https://deb.nodesource.com/setup | bash -
+    apt-get install nodejs
+
+##Database
+The default recommended database management system is Postgresql. However, django supports any Relational Databases. First, install Postgresql as the database management system:
+
+    sudo apt-get –y install postgresql
+
+Then, create a user (**timtec-production**) on postgresql:
+
+    sudo su - postgres -c "createuser -d timtec-production" 
+
+Finally, create the database:
+
+    createdb timtec-production
+
+##Python Virtual Environment and Javascript Dependencies
+First, from timtec’s directory, copy the configuration files out of Tim Tec’s repository. This file will keep private keys, passwords and other private information.
+
+    cp -a timtec/settings_local_production.py ../settings_production.py
+
+Now, create a virtual environment for Python and also install the dependencies for python and nodejs. The following command will perform every step automatically, however, this guide contains the manual process, if necessary.
+
+    make create-production
+
+The script may prompt you asking for timtec-productions’s sudo password. Should any errors occur, please run the make command again, since most of the errors may be caused by problems with internet connection.
+
+##Creating the Virtual Environment Manually (Optional)
+First, create Python’s virtual environment:
+
+    virtualenv timtec-env
+    source timtec-env/bin/activate
+
+Afterwards, install the dependencies:
+
+    cd timtec
+    make
+
+The script may prompt you asking for timtec-productions’s sudo password. Should any errors occur, please run the make command again, since most of the errors may be caused by problems with internet connection.
+
+##Initial Data
+In order to load the initial data for the application, you must execute the following command on Timtec’s root directory, with the virtual environment up and running:
+
+    ./manage.py loaddata initial
+
+Then, to define an administrator’s password, execute:
+
+    ./manage.py changepassword admin
+
+Now, it is possible to access django’s administrator interface at /django/admin.
