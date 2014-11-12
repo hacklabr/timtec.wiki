@@ -87,7 +87,7 @@ The script may prompt you asking for timtec-productions’s sudo password. Shoul
 ##Web Server and Application Server
 First, install NGINX and UWSGI:
 
-    sudo apt-get install -y nginx uwsgi
+    sudo apt-get install -y nginx uwsgi uwsgi-plugin-python
 
 Now, configure NGINX adding a file named **timtec-production** to the NGINX configuration folder at **/etc/nginx/sites-enabled/**. Tim Tec’s directory contains an example of this configuration file. Copy this example and change the necessary information:
 
