@@ -45,6 +45,8 @@ It is important to notice that Ubuntu use node as nodejs, so in order to guarant
     curl -sL https://deb.nodesource.com/setup | bash -
     apt-get install nodejs
 
+For more information please refer to the following link: [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
+
 ##Database
 The default recommended database management system is Postgresql. However, django supports any Relational Databases. First, install Postgresql as the database management system:
 
@@ -57,8 +59,6 @@ Then, create a user (**timtec-production**) on postgresql:
 Finally, create the database:
 
     createdb timtec-production
-
-For more information please refer to the following link: [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ##Python Virtual Environment and Javascript Dependencies
 First, from timtec’s directory, copy the configuration files out of Tim Tec’s repository. This file will keep private keys, passwords and other private information.
