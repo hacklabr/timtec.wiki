@@ -21,7 +21,6 @@ Primeiro, vamos instalar as dependências:
     sudo apt-get install -y git libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv
 
 ### Instalando o nodejs
-Mais informações aqui: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 #### Ubuntu
     sudo apt-get install -y nodejs npm
@@ -35,6 +34,8 @@ Diferente de todas as outras distrubuições, o ubuntu usa o node como nodejs, e
     apt-get curl
     curl -sL https://deb.nodesource.com/setup | bash -
     apt-get install nodejs
+
+Mais informações aqui: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ### Banco de dados
 Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relacionais.
