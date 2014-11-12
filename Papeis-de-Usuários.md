@@ -3,16 +3,23 @@
 ## 1. Gestão de usuários (Tela de gestão de usuários) (Não implementado ainda)
 
 1.1 Mudar papéis dos usuários
+
 1.2 Bloquear e desbloquear usuário
 
 ## 2. Administração Geral (Não implementado ainda)
 
 2.1. Administração da home (tela de edição da home)
+
 2.2. Escolher os 6 cursos que terão destaque na home, bem como seu ordem
+
 2.3. Escolher os cursos da seção "próximos lançamentos" (Apenas tema timtec)
+
 2.4. Definir a conta do twitter que alimentará o feed de notícias da home (Apenas tema timtec)
+
 2.5. Editar conteúdo da política de privacidade
+
 2.6. Editar conteúdo do Termo de Uso
+
 2.7. Editar conteúdo da página "Sobre"
 
 ## Gestão dos cursos
