@@ -81,13 +81,28 @@ Afterwards, install the dependencies:
 
 The script may prompt you asking for timtec-productions’s sudo password. Should any errors occur, please run the make command again, since most of the errors may be caused by problems with internet connection.
 
-##Initial Data
-In order to load the initial data for the application, you must execute the following command on Timtec’s root directory, with the virtual environment up and running:
+##Web Server and Application Server
+First, install NGINX and UWSGI:
 
-    ./manage.py loaddata initial
+    sudo apt-get install -y nginx uwsgi
 
-Then, to define an administrator’s password, execute:
+Now, configure NGINX adding a file named **timtec-production** to the NGINX configuration folder at **/etc/nginx/sites-enabled/**. Tim Tec’s directory contains an example of this configuration file. Copy this example and change the necessary information:
 
-    ./manage.py changepassword admin
+    sudo cp timtec/scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
+    sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production
+    sudo rm /etc/nginx/sites-enabled/default
+    sudo nginx -s reload
+    sudo nginx -s reload
+Now, configure UWSGI adding a file named **timtec-production.ini** to the UWSGI configuration folder at **/etc/uwsgi/apps-available/**. An example of this configuration file can be found at Tim Tec’s directory. Copy this example and change the necessary information:
 
-Now, it is possible to access django’s administrator interface at /django/admin.
+    sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/ 
+    sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
+    sudo service uwsgi start
+Then, edit both nginx and django configuration files, setting your domain information. Nginx’s configuration file can be found at: _/etc/nginx/sites-enabled/_  
+_Django’s_ configuration file can be found at: _/home/timtec-production/settings_production.py_. In this file, change ALLOWED_HOSTS variable, defining it with your domain. Only domains listed on this variable can access the application. For local access add localhost as one of the values for the variable.  
+After configuring the domain’s information, run:
+
+    make update-production
+Then, to update nginx configurations:
+
+    sudo nginx -s reload
