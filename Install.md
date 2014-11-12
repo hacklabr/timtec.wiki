@@ -29,7 +29,6 @@ First, download Tim Tec’s dependencies:
     sudo apt-get install -y git libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv
 
 ##Installing Nodejs
-For more information please refer to the following link: [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ##Ubuntu
 
@@ -57,6 +56,8 @@ Then, create a user (**timtec-production**) on postgresql:
 Finally, create the database:
 
     createdb timtec-production
+
+For more information please refer to the following link: [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ##Python Virtual Environment and Javascript Dependencies
 First, from timtec’s directory, copy the configuration files out of Tim Tec’s repository. This file will keep private keys, passwords and other private information.
