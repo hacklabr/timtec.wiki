@@ -1,4 +1,15 @@
-#Configuration
+##Initial Data
+In order to load the initial data for the application, you must execute the following command on Timtec’s root directory, with the virtual environment up and running:
+
+    ./manage.py loaddata initial
+
+Then, to define an administrator’s password, execute:
+
+    ./manage.py changepassword admin
+
+Now, it is possible to access django’s administrator interface at /django/admin.
+
+##Configuration
 TIM Tec’s configuration is made defining variables on [django’s settings](https://docs.djangoproject.com/en/1.6/ref/settings/) module, using settings_production.py file. Please avoid keeping that file in the repository’s directory, otherwise every source code update will overwrite it.  
 All relevant configuration variables have been isolated in this python module, in order to simplify the configuration process, because django’s settings module also defines project specific information, for instance, django’s apps used by the project.  
 First, activated the virtual environment:
@@ -11,17 +22,6 @@ After any change made to settings_production.py file, the following command shou
 
 For advanced users, settings.py file contains most of the definitions for TIM Tec’s application. It can be found inside the root repository directory at timtec/settings.py.  
 The following sections describe each configuration’s variable.
-
-##Initial Data
-In order to load the initial data for the application, you must execute the following command on Timtec’s root directory, with the virtual environment up and running:
-
-    ./manage.py loaddata initial
-
-Then, to define an administrator’s password, execute:
-
-    ./manage.py changepassword admin
-
-Now, it is possible to access django’s administrator interface at /django/admin.
 
 ##Theme
 Define a Theme for TIM Tec. There are, currently, three possible themes:
