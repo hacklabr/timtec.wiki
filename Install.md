@@ -33,6 +33,7 @@ First, download Tim Tec’s dependencies:
 ##Ubuntu
 
     sudo apt-get update
+    sudo apt-get install -y nodejs npm
 
 It is important to notice that Ubuntu use node as nodejs, so in order to guaranty Time Tec’s scripts compatibility with Ubuntu, it is necessary to create the following link:  
 
