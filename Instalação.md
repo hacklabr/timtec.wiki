@@ -19,7 +19,7 @@ Caso o usuário exista, o comando acima deve retornar uma linha semelhante a seg
 
 Caso não exista é possível criá-lo com:
 
-    sudo useradd --groups sudoers --create-home --password <uma senha de sua preferência> timtec-production
+    sudo useradd --groups sudo --create-home --password <uma senha de sua preferência> timtec-production
 
 Dentro da home do usuário, primeiro vamos instalar o git e clonar o repositório
 
