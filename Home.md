@@ -1,18 +1,19 @@
-Bem vindo ao wiki do TIM Tec
+# Documentação do TIM Tec
 
 [English version](Home-en)
 
+## Instalação e configuração
 [[Instalação]]
 
 [[Configuração]]
+
+## Desenvolvimento
 
 [[DjangoTools]]
 
 [[Adicionando dependências usando o bower]]
 
 [[Atividades]]
-
-[[Aula]]
 
 [[Papeis de Usuários]]
 
