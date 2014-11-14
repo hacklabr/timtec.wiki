@@ -7,7 +7,19 @@ Na pasta scripts, há um shell scritp que executa exatamente os passos a seguir.
 
 Sugerimos que o usuário usado para fazer a instalação não seja o root. Aqui, o usuário que está fazendo a instalação é o **timtec-production**. Assim, nos comandos abaixo, substitua o nome do usuário pelo que você estiver usando. Os scripts possuem uma variável para definir o usuário que executará o proxy (wsgi). Caso use um usuário diferente, olhe o arquivo Makefile e faça as alterações necessárias.
 
-Este tutorial pressupões que você esteja logado com o usuário timtec-production, que ele esteja no grupo sudo.
+Este tutorial pressupões que você esteja logado com o usuário timtec-production, que ele esteja no grupo sudoers.
+
+É possível verificar se o usuário timtec-production existe através do comando:
+
+    grep timtec-production /etc/passwd
+
+Caso o usuário exista, o comando acima deve retornar uma linha semelhante a seguinte:
+
+    timtec-production:x:999:999::/home/timtec-production:
+
+Caso não exista é possível criá-lo com:
+
+    sudo useradd --groups sudoers --create-home --password <uma senha de sua preferência> timtec-production
 
 Dentro da home do usuário, primeiro vamos instalar o git e clonar o repositório
 
@@ -25,24 +37,21 @@ Primeiro, vamos instalar as dependências:
 #### Ubuntu
     sudo apt-get install -y nodejs npm
 
-Diferente de todas as outras distrubuições, o ubuntu usa o node como nodejs, então vamos criar o link simbólico abaixo para torná-lo compatível com nossos scripts:
 
-    sudo ln -s /usr/bin/nodejs /usr/local/bin/node
-
-#### Debian
+#### Debian (não testei!!!)
 
     apt-get curl
     curl -sL https://deb.nodesource.com/setup | bash -
     apt-get install nodejs
 
-Mais informações aqui: https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
+Mais informações [neste link](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ### Banco de dados
 Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relacionais.
 
     sudo apt-get install -y postgresql
     sudo su - postgres -c "createuser -d timtec-production"
-    createdb timtec-production
+    sudo su - postgres -c "createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production"
 
 ### Ambiente virtual python e dependências de javascript
 
@@ -59,8 +68,8 @@ O script pode pedir a senha do usuário timtec-production por conta do sudo. Se 
 ### Criando ambiente virtual manualmente (opcional, use este ou o make create-production)
 Em seguida, vamos criar o ambiente virtual python:
 
-    virtualenv timtec-env
-    source timtec-env/bin/activate
+    virtualenv /home/timtec-production/env
+    source /home/timtec-production/env/bin/activate
 
 Agora vamos instalar as dependências:
 
