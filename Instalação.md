@@ -3,11 +3,11 @@
 ## Ubuntu 14.04 e Debian 7.7
 Para usar o TIM Tec em produção sugerimos uma arquitetura usando o nginx como servidor web e o [uwsgi](https://uwsgi-docs.readthedocs.org/en/latest/) como proxy.
 
-Na pasta scripts, há um shell scritp que executa exatamente os passos a seguir. Se tiver pressa, olhe os scripts bootstrap-ubuntu.sh e production-ubuntu.sh.
+Na pasta scripts, há um shell script que executa exatamente os passos a seguir. Se tiver pressa, olhe os scripts bootstrap-ubuntu.sh e production-ubuntu.sh.
 
 Sugerimos que o usuário usado para fazer a instalação não seja o root. Aqui, o usuário que está fazendo a instalação é o **timtec-production**. Assim, nos comandos abaixo, substitua o nome do usuário pelo que você estiver usando. Os scripts possuem uma variável para definir o usuário que executará o proxy (wsgi). Caso use um usuário diferente, olhe o arquivo Makefile e faça as alterações necessárias.
 
-Este tutorial pressupões que você esteja logado com o usuário timtec-production, que ele esteja no grupo sudoers.
+Este tutorial pressupões que você esteja logado com o usuário timtec-production, que ele esteja no grupo sudo.
 
 É possível verificar se o usuário timtec-production existe através do comando:
 
@@ -38,7 +38,7 @@ Primeiro, vamos instalar as dependências:
     sudo apt-get install -y nodejs npm
 
 
-#### Debian (não testei!!!)
+#### Debian
 
     apt-get curl
     curl -sL https://deb.nodesource.com/setup | bash -
