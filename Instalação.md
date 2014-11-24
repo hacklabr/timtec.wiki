@@ -54,7 +54,7 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
 
     sudo apt-get install -y postgresql
     sudo su - postgres -c "createuser -d timtec-production"
-    sudo su - postgres -c "createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production"
+    createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production
 
 ### Ambiente virtual python e dependências de javascript
 
