@@ -37,6 +37,9 @@ Primeiro, vamos instalar as dependências:
 #### Ubuntu
     sudo apt-get install -y nodejs npm
 
+Diferente de todas as outras distribuições, o ubuntu usa o comando node para o nodejs por padrão, então vamos fazer isso:
+
+    sudo update-alternatives --install /usr/bin/node node /usr/bin/nodejs 10
 
 #### Debian
 
