@@ -27,7 +27,7 @@ Definição o tema do TIM Tec. Atualmente temos 3 temas:
 
 * **default**: tema neutro, padrão do software
 * **timtec**: tema usado em timtec.com.br
-* **ifsul**: tema desenvolvido para o Instituto Federal de Educação, Ciência e Tecnologia
+* **if**: tema desenvolvido para o Instituto Federal de Educação, Ciência e Tecnologia
 
 Basta colocar o valor de uma destas 3 strings acima na variável TIMTEC_THEME, ex:
 
