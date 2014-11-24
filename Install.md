@@ -49,7 +49,7 @@ First, download Tim Tec’s dependencies:
 
 It is important to notice that Ubuntu use node as nodejs, so in order to guaranty Time Tec’s scripts compatibility with Ubuntu, it is necessary to create the following link:  
 
-    sudo ln -s /usr/bin/nodejs /usr/local/bin/node
+    sudo update-alternatives --install /usr/bin/node node /usr/bin/nodejs 10
 
 ### Debian
 
@@ -57,12 +57,12 @@ It is important to notice that Ubuntu use node as nodejs, so in order to guarant
     curl -sL https://deb.nodesource.com/setup | bash -
     apt-get install nodejs
 
-For more information please refer to the following link: [https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
+For more information please refer to the [following link](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
 ### Database
 The default recommended database management system is Postgresql. However, django supports any Relational Databases. First, install Postgresql as the database management system:
 
-    sudo apt-get –y install postgresql
+    sudo apt-get install -y postgresql
 
 Then, create a user (**timtec-production**) on postgresql:
 
@@ -70,7 +70,7 @@ Then, create a user (**timtec-production**) on postgresql:
 
 Finally, create the database:
 
-    sudo su - postgres -c "createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production"
+    createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production
 
 ### Python Virtual Environment and Javascript Dependencies
 First, from timtec’s directory, copy the configuration files out of Tim Tec’s repository. This file will keep private keys, passwords and other private information.
@@ -86,8 +86,8 @@ The script may prompt you asking for timtec-productions’s sudo password. Shoul
 ### Creating the Virtual Environment Manually (Optional, use this or do: make create-production)
 First, create Python’s virtual environment:
 
-    virtualenv timtec-env
-    source timtec-env/bin/activate
+    virtualenv /home/timtec-production/env
+    source /home/timtec-production/env/bin/activate
 
 Afterwards, install the dependencies:
 
@@ -103,7 +103,7 @@ First, install NGINX and UWSGI:
 
 Now, configure UWSGI adding a file named **timtec-production.ini** to the UWSGI configuration folder at **/etc/uwsgi/apps-available/**. An example of this configuration file can be found at Tim Tec’s directory. Copy this example and change the necessary information:
 
-    sudo cp timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/ 
+    sudo cp scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/ 
     sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
     sudo service uwsgi start
 
