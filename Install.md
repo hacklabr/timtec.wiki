@@ -73,9 +73,11 @@ Finally, create the database:
     createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production
 
 ### Python Virtual Environment and Javascript Dependencies
-First, from timtec’s directory, copy the configuration files out of Tim Tec’s repository. This file will keep private keys, passwords and other private information.
+Create a local config file:
 
-    cp -a timtec/settings_local_production.py ../settings_production.py
+    cp -a timtec/settings_local.py.template timtec/settings_local.py
+
+Edit the created file `timtec/settings_local.py` and search for TODO sections to configure all the important parameters. **The system wil not work correctly if this file is not set up properly**.
 
 Now, create a virtual environment for Python and also install the dependencies for python and nodejs. The following command will perform every step automatically, however, this guide contains the manual process, if necessary.
 
