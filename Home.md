@@ -7,6 +7,12 @@
 
 [[Configuração]]
 
+## Design
+
+[[Temas]]
+
+[[Tutorial para criação de tema]]
+
 ## Desenvolvimento
 
 [[DjangoTools]]
