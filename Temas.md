@@ -1,6 +1,6 @@
 # Temas
 
-Os arquivos javascript e as folhas de estilo (CSS) são minificados e conpilados, respectivamente, usando o [django-pipeline](https://django-pipeline.readthedocs.org/en/latest/).
+Os arquivos javascript e as folhas de estilo (CSS) são minificados e compilados, respectivamente, usando o [django-pipeline](https://django-pipeline.readthedocs.org/en/latest/).
 
 # Templates Django
 O TIM Tec usa o framework web Django, e no _frontend_ a [linguagem de template Django (Django template language)](https://docs.djangoproject.com/en/1.6/topics/templates/), que é projetada para ser confortável para pessoas acostumadas a trabalhar com HTML. Ela é a camada de apresentação, constituída de variáveis, filtros e **tags**, isolada da camada lógica, escrita em python.
