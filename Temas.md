@@ -26,10 +26,7 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 ![Home](http://i.imgur.com/Nf0GJer.png)
 
 ## forum.html
-
-
-
-
+![Forum](http://i.imgur.com/3y3BKS7.png)
 
 ## account
 ## administration
