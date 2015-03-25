@@ -16,7 +16,7 @@ O tema mais importante ainda é o tema chamado `default`, é dele que todos os o
 
 O nome de cada tema é simplesmente o nome do diretório, no projeto preferimos ter só caracteres em minúsculo e traço ('-') para nomear os temas, assim a compatibilidade entre todos os sistemas e as várias formas que esse nome é usado fica garantida. Para esse tutorial vamos chamar o nosso tema de `tutorial`.
 
-Para começar um tema crie uma pasta dentro da pasta `themes` com o nome de `tutorial`. Dentro dela coloque o mínimo necessário para um tema que são as pastas `templates` e a pasta `static`.
+Para começar um tema crie uma pasta dentro da pasta `themes` com o nome de `tutorial`. Dentro dela coloque o mínimo necessário para um tema que são as pastas `templates` e a pasta `static`. A pasta `static` vai conter o novo logo e as modificações de estilo que vamos fazer, então dentro dela crie a pasta `css` para os estilos e a pasta `img` para a imagem do logo.
 
 A sua arvore deve ficar assim:
 
@@ -25,7 +25,11 @@ themes
   ↳ tutorial 
       ↳ templates
       ↳ static
+          ↳ css
+          ↳ img
 ```
+
+Essa é a estrutura básica que todos os temas devem seguir. No diretório templates você tem os arquivos de html template para gerar as paginas do sistema e no diretório static vc tem
 
 # Configurar o tema no timtec
 
