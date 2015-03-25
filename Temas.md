@@ -29,6 +29,9 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 ![Forum](http://i.imgur.com/3y3BKS7.png)
 
 ## account
+* Login
+![Login](http://i.imgur.com/gKOYBZV.png)
+
 ## administration
 ## core
 ## flatpages
