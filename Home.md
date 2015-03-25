@@ -15,6 +15,4 @@
 
 [[Atividades]]
 
-[[Papeis de Usuários]]
-
 [[ [Dev] Instalação no Archlinux]]
