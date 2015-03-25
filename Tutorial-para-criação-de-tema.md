@@ -14,7 +14,18 @@ Dentro da raiz do projeto encontramos a pasta `themes` que contém todos os tema
 
 O tema mais importante ainda é o tema chamado `default`, é dele que todos os outros temas importam arquivos e tudo que não tiver definido em algum tema é definido no tema `default`. Uma regra simples para construir um tema novo é só copiar arquivos do `default` para outra pasta. 
 
-O nome de cada tema é simplesmente o nome do diretório, no projeto preferimos ter só caracteres em minúsculo e traço ('-') para nomear os temas, assim a compatibilidade entre todos os sistemas e as várias formas que esse nome é usado fica garantida.
+O nome de cada tema é simplesmente o nome do diretório, no projeto preferimos ter só caracteres em minúsculo e traço ('-') para nomear os temas, assim a compatibilidade entre todos os sistemas e as várias formas que esse nome é usado fica garantida. Para esse tutorial vamos chamar o nosso tema de `tutorial`.
+
+Para começar um tema crie uma pasta dentro da pasta `themes` com o nome de `tutorial`. Dentro dela coloque o mínimo necessário para um tema que são as pastas `templates` e a pasta `static`.
+
+A sua arvore deve ficar assim:
+
+```
+themes
+     ↳ tutorial 
+               ↳ templates
+               ↳ static
+```
 
 # Configurar o tema no timtec
 
