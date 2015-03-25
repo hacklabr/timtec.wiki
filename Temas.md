@@ -14,7 +14,10 @@ O tema default é o tema base do timtec. Segue abaixo a lista de templates do di
 
 ## base.html
 
-Quase todos os templates (com exceção dos começado por "_") [extendem o template](https://docs.djangoproject.com/en/1.6/topics/templates/#template-inheritance) base.html. Nele é criado a estrutura básica do HTML, e nele são declaradas as tags `<head>` e `<body>`. Este template também define os principais [blocos](https://docs.djangoproject.com/en/1.6/topics/templates/#template-inheritance) 
+Quase todos os templates (com exceção dos começado por "_") [extendem o template](https://docs.djangoproject.com/en/1.6/topics/templates/#template-inheritance) base.html. Nele é criado a estrutura básica do HTML, e nele são declaradas as tags `<head>` e `<body>`. Este template também define os principais [blocos](https://docs.djangoproject.com/en/1.6/topics/templates/#template-inheritance) e usa a [tag include](https://docs.djangoproject.com/en/1.6/ref/templates/builtins/#include) para inserir o cabeçalho (header.html) e o rodapé (footer.html), que serão vistos mais adiante.
+
+## Herança de Templates
+Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6/topics/templates/#template-inheritance) para evitar repetição no código
 
 account
 administration
@@ -59,7 +62,7 @@ question-create.html 	fixing forum pages layout 	4 months ago
 question.html 	i18n for question template, and some litle fixes 	16 days ago
 user-courses.html
 
-## Hierarquia de Templates
+
 
 
 ## Estrutura da Folha de estilos (less)
