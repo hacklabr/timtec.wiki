@@ -33,11 +33,15 @@ Essa é a estrutura básica que todos os temas devem seguir. No diretório templ
 
 # Configurar o tema no timtec
 
-É preciso setar o tema no arquivo `settings-local.py`.
+Criamos o nosso tema, mas agora é preciso dizer para o sistema usa-lo ao invés dos temas que já estavam instalados. O que controla qual é o tema atual é a variável `TIMTEC_THEME` no arquivo `settings-local.py`. Mudar essa variável para 'tutorial' (com as aspas) faz com que o nosso novo tema seja carregado.
+
+Reinicie o Timtec e veja o seu tema rodando. Ele vai ser exatamente igual ao tema default, porque nós ainda não modificamos nenhum arquivo.
 
 # Trocar o logo do sistema
 
-Botar uma imagem qualquer em `<nome-do-tema>/static/images/logo.png`.
+Botar uma imagem qualquer em `themes/tutorial/static/images/logo.png`.
+
+Recarregue o Timtec e você verá o novo tema no browser.
 
 # Por onde continuar
 
