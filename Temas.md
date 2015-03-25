@@ -29,47 +29,47 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 
 
 
-account
-administration
-core
-flatpages
-metron
-socialaccount
+## account
+## administration
+## core
+## flatpages
+## metron
+## socialaccount
 
 
-_admin_header_inline.html
-_contact_form.html
-_course-details-inline.html
-_course-header-inline.html
-_course_authors_inline.html
-_course_professors_modal.html
-_courses_aside.html
-_create_class_modal.html
-_forum_inline.html
-_highlight.html
-_lesson_header.html
-_login_modal.html
-_modal_about.html
-_notes_inline.html
-_signup_modal.html
-accept-terms.html
-class_edit.html
-classes.html
-course-material.html
-course-notes.html
-course.html
-courses.html
-empty.html
-footer.html
-lesson.html
-message.html
-messages.html
-notes.html
-profile-edit.html
-profile.html
-question-create.html
-question.html
-user-courses.html
+## _admin_header_inline.html
+## _contact_form.html
+## _course-details-inline.html
+## _course-header-inline.html
+## _course_authors_inline.html
+## _course_professors_modal.html
+## _courses_aside.html
+## _create_class_modal.html
+## _forum_inline.html
+## _highlight.html
+## _lesson_header.html
+## _login_modal.html
+## _modal_about.html
+## _notes_inline.html
+## _signup_modal.html
+## accept-terms.html
+## class_edit.html
+## classes.html
+## course-material.html
+## course-notes.html
+## course.html
+## courses.html
+## empty.html
+## footer.html
+## lesson.html
+## message.html
+## messages.html
+## notes.html
+## profile-edit.html
+## profile.html
+## question-create.html
+## question.html
+## user-courses.html
 
 
 ## Estrutura das folhas de estilos (less)
