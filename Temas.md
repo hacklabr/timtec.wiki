@@ -72,7 +72,34 @@ question.html
 user-courses.html
 
 
-## Estrutura da Folha de estilos (less)
+## Estrutura das folhas de estilos (less)
+
+O Timtec utiliza o [Bootstrap](https://github.com/twbs/bootstrap) como framework base bem como [Less](https://github.com/less/less.js) para escrever e pré-processar os estilos (CSS) dos temas.  
+
+A estrutura de arquivos apresenta-se conforme abaixo:
+
+tema/
+    static/
+        css/
+        |-- less/
+        |   |-- components/      # componentes reaprovetáveis da interface
+        |   |   |-- ...
+        |   |
+        |   |-- modules/         # módulos básicos da interface
+        |   |   |-- ...
+        |   |   
+        |   |-- pages/           # estilos específicos de páginas e áreas do site
+        |   |   |-- ...
+        |   | 
+        |   |-- main.less        # arquivo que importa e compila todos os outros arquivos
+
+O arquivo main.less do tema padrão importa o arquivo principal do Bootstrap bem como os demais arquivos Less do tema.
+
+O arquivo settings.less na pasta modules é o que sobreescreve as variáveis do Bootstrap que forem necessárias, bem onde estão as variáveis específicas do tema.
+
+A estrutura de pasta é a mesma no tema padrão e nos demais temas, que importam o arquivo main.less do tema padrão para que ele seja usado como base.
+
+Quando alguma modificação na interface é necessária, é recomendado manter a mesma estrutura de arquivos do tema base, ou seja, para alterar as variáveis Less do projeto cria-se um settings.less da mesma forma que existe no tema padrão, para modificar algum elemento da página de cursos cria-se o arquivo courses.less na pasta pages, e assim por diante.
 
 ## O Tema padrão
 
