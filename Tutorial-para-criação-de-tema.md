@@ -22,9 +22,9 @@ A sua arvore deve ficar assim:
 
 ```
 themes
-     ↳ tutorial 
-               ↳ templates
-               ↳ static
+  ↳ tutorial 
+      ↳ templates
+      ↳ static
 ```
 
 # Configurar o tema no timtec
