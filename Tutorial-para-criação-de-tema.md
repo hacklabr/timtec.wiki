@@ -18,6 +18,12 @@ O nome de cada tema é simplesmente o nome do diretório, no projeto preferimos 
 
 # Configurar o tema no timtec
 
+É preciso setar o tema no arquivo `settings-local.py`.
+
 # Trocar o logo do sistema
 
+Botar uma imagem qualquer em `<nome-do-tema>/static/images/logo.png`.
+
 # Por onde continuar
+
+Seguir o padrão definido do `default` e no guia de temas é o necessário para implementar todas as features necessárias para ter o timtec com a cara que você quiser.
