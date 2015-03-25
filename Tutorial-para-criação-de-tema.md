@@ -10,7 +10,11 @@ Para esse tutorial vamos supor que você já baixou o código, fez a instalaçã
 
 # Criando a pasta de temas e estrutura
 
-Dentro da raiz do projeto encontramos a pasta `themes` que contém todos os temas do timtec, é lá que iremos colocar os nossos arquivos para poder criar o nosso tema. Dentro da pasta podemos ver os temas que já foram incorporados ao desenvolvimento do sistema como `new-if` e `timtec`. Mais importante ainda é o tema chamado `default`
+Dentro da raiz do projeto encontramos a pasta `themes` que contém todos os temas do timtec, é lá que iremos colocar os nossos arquivos para poder criar o nosso tema. Dentro da pasta podemos ver os temas que já foram incorporados ao desenvolvimento do sistema como `new-if` e `timtec`.
+
+O tema mais importante ainda é o tema chamado `default`, é dele que todos os outros temas importam arquivos e tudo que não tiver definido em algum tema é definido no tema `default`. Uma regra simples para construir um tema novo é só copiar arquivos do `default` para outra pasta. 
+
+O nome de cada tema é simplesmente o nome do diretório, no projeto preferimos ter só caracteres em minúsculo e traço ('-') para nomear os temas, assim a compatibilidade entre todos os sistemas e as várias formas que esse nome é usado fica garantida.
 
 # Configurar o tema no timtec
 
