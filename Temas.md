@@ -36,6 +36,12 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 ![Password Reset Form](http://i.imgur.com/5wqtwjy.png)
 
 ## administration
+* course-material-admin.html
+![Course Material Admin](http://i.imgur.com/h1PNYUv.png)
+
+* courses.html
+![Courses](http://i.imgur.com/CiHFFLp.png)
+
 ## core
 ## flatpages
 ## metron
