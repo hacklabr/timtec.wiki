@@ -78,7 +78,20 @@ O Timtec utiliza o [Bootstrap](https://github.com/twbs/bootstrap) como framework
 
 A estrutura de arquivos apresenta-se conforme abaixo:
 
-
+    tema/
+        static/
+            css/
+            |-- less/
+            |   |-- components/      # componentes reaprovetáveis da interface
+            |   |   |-- ...
+            |   |
+            |   |-- modules/         # módulos básicos da interface
+            |   |   |-- ...
+            |   |   
+            |   |-- pages/           # estilos específicos de páginas e áreas do site
+            |   |   |-- ...
+            |   | 
+            |   |-- main.less        # arquivo que importa e compila todos os outros arquivos
 
 O arquivo main.less do tema padrão importa o arquivo principal do Bootstrap bem como os demais arquivos Less do tema.
 
