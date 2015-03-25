@@ -29,8 +29,11 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 ![Forum](http://i.imgur.com/3y3BKS7.png)
 
 ## account
-* Login
+* login.html
 ![Login](http://i.imgur.com/gKOYBZV.png)
+
+* password_reset_from_key.html
+![Password Reset Form](http://i.imgur.com/5wqtwjy.png)
 
 ## administration
 ## core
