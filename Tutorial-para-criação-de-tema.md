@@ -6,7 +6,7 @@ Neste tutorial veremos como criar um novo tema para o Timtec para customizar a a
 - Configurar o timtec para usar o novo tema
 - Trocar o logo do site
 
-Para esse tutorial vamos supor que você já baixou o código, fez a instalação do sistema e esta com um gerenciador de arquivos aberto ou com um terminal na pasta raiz do projeto.
+Para esse tutorial vamos supor que você já baixou o código, fez a instalação do sistema e esta com um gerenciador de arquivos aberto ou com um terminal na pasta raiz do projeto. O [guia de temas](https://github.com/hacklabr/timtec/wiki/Temas) pode ajudar com qualquer dúvida que você ficar sobre o sistema de temas.
 
 # Criando a pasta de temas e estrutura
 
@@ -26,4 +26,4 @@ Botar uma imagem qualquer em `<nome-do-tema>/static/images/logo.png`.
 
 # Por onde continuar
 
-Seguir o padrão definido do `default` e no guia de temas é o necessário para implementar todas as features necessárias para ter o timtec com a cara que você quiser.
+Seguir o padrão definido do `default` e no [guia de temas](https://github.com/hacklabr/timtec/wiki/Temas) é o necessário para implementar todas as features necessárias para ter o timtec com a cara que você quiser.
