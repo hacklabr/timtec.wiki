@@ -95,13 +95,13 @@ A estrutura de arquivos apresenta-se conforme abaixo:
             |   |-- main.less # arquivo que importa e compila
                                 todos os outros arquivos    
 
-O arquivo main.less do tema padrão importa o arquivo principal do Bootstrap bem como os demais arquivos Less do tema.
+O arquivo `main.less` do tema padrão importa o arquivo principal do Bootstrap bem como os demais arquivos Less do tema.
 
-O arquivo settings.less na pasta modules é o que sobreescreve as variáveis do Bootstrap que forem necessárias, bem onde estão as variáveis específicas do tema.
+O arquivo `settings.less` na pasta `modules` é o que sobreescreve as variáveis do Bootstrap que forem necessárias, bem onde estão as variáveis específicas do tema.
 
-A estrutura de pasta é a mesma no tema padrão e nos demais temas, que importam o arquivo main.less do tema padrão para que ele seja usado como base.
+A estrutura de pasta é a mesma no tema padrão e nos demais temas, que importam o arquivo `main.less` do tema padrão para que ele seja usado como base.
 
-Quando alguma modificação na interface é necessária, é recomendado manter a mesma estrutura de arquivos do tema base, ou seja, para alterar as variáveis Less do projeto cria-se um settings.less da mesma forma que existe no tema padrão, para modificar algum elemento da página de cursos cria-se o arquivo courses.less na pasta pages, e assim por diante.
+Quando alguma modificação na interface é necessária, é recomendado manter a mesma estrutura de arquivos do tema base, ou seja, para alterar as variáveis Less do projeto cria-se um `settings.less` da mesma forma que existe no tema padrão, para modificar algum elemento da página de cursos cria-se o arquivo `courses.less` na pasta `pages`, e assim por diante.
 
 ## O Tema padrão
 
