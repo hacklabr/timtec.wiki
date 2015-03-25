@@ -20,8 +20,10 @@ Quase todos os templates (com exceção dos começado por "_") [extendem o templ
 Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6/topics/templates/#template-inheritance) para evitar repetição no código. Para isso, usamos a tag extends, e sobrescrevemos os blocos (definidos pela tag block) que desejamos. O template base.html tem dois blocos importantes: o content, onde vão os conteúdos da página, e o block js, usado para incluir arquivos javascritp específicos para cada página.
 
 ## header.html
+![Header](http://i.imgur.com/8mb61or.png)
 
 ## home.html
+![Home](http://i.imgur.com/Nf0GJer.png)
 
 ## forum.html
 
@@ -35,8 +37,6 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 ## flatpages
 ## metron
 ## socialaccount
-
-
 ## _admin_header_inline.html
 ## _contact_form.html
 ## _course-details-inline.html
@@ -61,6 +61,8 @@ Usamos a [herança de templates do django](https://docs.djangoproject.com/en/1.6
 ## courses.html
 ## empty.html
 ## footer.html
+![Footer](http://i.imgur.com/0L6ayW6.png)
+
 ## lesson.html
 ## message.html
 ## messages.html
