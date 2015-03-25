@@ -4,7 +4,7 @@ Neste tutorial veremos como criar um novo tema para o Timtec para customizar a a
 
 - Criar pastas necessárias para colocar os novos assets
 - Configurar o timtec para usar o novo tema
-- Trocar o logo do site
+- Trocar o banner da home do site
 
 Para esse tutorial vamos supor que você já baixou o código, fez a instalação do sistema e esta com um gerenciador de arquivos aberto ou com um terminal na pasta raiz do projeto. O [guia de temas](https://github.com/hacklabr/timtec/wiki/Temas) pode ajudar com qualquer dúvida que você ficar sobre o sistema de temas.
 
@@ -16,7 +16,7 @@ O tema mais importante ainda é o tema chamado `default`, é dele que todos os o
 
 O nome de cada tema é simplesmente o nome do diretório, no projeto preferimos ter só caracteres em minúsculo e traço ('-') para nomear os temas, assim a compatibilidade entre todos os sistemas e as várias formas que esse nome é usado fica garantida. Para esse tutorial vamos chamar o nosso tema de `tutorial`.
 
-Para começar um tema crie uma pasta dentro da pasta `themes` com o nome de `tutorial`. Dentro dela coloque o mínimo necessário para um tema que são as pastas `templates` e a pasta `static`. A pasta `static` vai conter o novo logo e as modificações de estilo que vamos fazer, então dentro dela crie a pasta `css` para os estilos e a pasta `img` para a imagem do logo.
+Para começar um tema crie uma pasta dentro da pasta `themes` com o nome de `tutorial`. Dentro dela coloque o mínimo necessário para um tema que são as pastas `templates` e a pasta `static`. A pasta `static` vai conter a nova imagem e as modificações de estilo que vamos fazer, então dentro dela crie a pasta `css` para os estilos e a pasta `img` para a imagens.
 
 A sua arvore deve ficar assim:
 
@@ -37,11 +37,11 @@ Criamos o nosso tema, mas agora é preciso dizer para o sistema usa-lo ao invés
 
 Reinicie o Timtec e veja o seu tema rodando. Ele vai ser exatamente igual ao tema default, porque nós ainda não modificamos nenhum arquivo.
 
-# Trocar o logo do sistema
+# Trocar o banner da home do sistema
 
-Botar uma imagem qualquer em `themes/tutorial/static/images/logo.png`.
+Botar uma imagem qualquer em `themes/tutorial/static/images/banner-home.png`.
 
-Recarregue o Timtec e você verá o novo tema no browser.
+Recarregue o Timtec e você verá o novo banner na home no browser.
 
 # Por onde continuar
 
