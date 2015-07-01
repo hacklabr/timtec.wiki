@@ -27,7 +27,8 @@ Definição o tema do TIM Tec. Atualmente temos 3 temas:
 
 * **default**: tema neutro, padrão do software
 * **timtec**: tema usado em timtec.com.br
-* **if**: tema desenvolvido para o Instituto Federal de Educação, Ciência e Tecnologia
+* **ifs-colors**: tema desenvolvido para os Institutos Federais de Educação, Ciência e Tecnologia
+* **if**: tema desenvolvido para o Institutos Federais de Educação, Ciência e Tecnologia
 
 Basta colocar o valor de uma destas 3 strings acima na variável TIMTEC_THEME, ex:
 
@@ -56,3 +57,13 @@ A Variável [ALLOWED_HOSTS](https://docs.djangoproject.com/en/1.6/ref/settings/#
 Definidas principalmente pela variável [EMAIL_BACKEND](https://docs.djangoproject.com/en/1.6/ref/settings/#email-backend). Verifique a documentação do django sobre envio de emails para maiores detalhes: https://docs.djangoproject.com/en/1.6/topics/email/#email-backends
 
 Caso a configuração de email esteja incorreta, ocorrerá um erro durante a criação de usuário.
+
+## Configuração da chave da api do youtube
+A chave da api do youtube serve para acessar informações sobre o Vídeo durante a criação das Unidades e do vídeo de introdução do curso.
+
+SEM ESTA CHAVE, A ADMINISTRAÇÃO DO CURSO NÃO IRÁ FUNCIONAR CORRETAMENTE!!!
+Veja como obter a chave da api do youtube neste link: https://developers.google.com/youtube/v3/getting-started?hl=pt-br
+
+Após obter a chave, defina a configuração:
+
+YOUTUBE_API_KEY = '<sua_chave_api_youtube>'
