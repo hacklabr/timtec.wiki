@@ -66,4 +66,4 @@ Veja como obter a chave da api do youtube neste link: https://developers.google.
 
 Após obter a chave, defina a configuração:
 
-YOUTUBE_API_KEY = 'sua_chave_api_youtube'
+`YOUTUBE_API_KEY = 'sua_chave_api_youtube'`
