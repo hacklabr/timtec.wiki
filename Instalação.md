@@ -60,9 +60,11 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
 
 Crie um arquivo de configuração local. Na raiz da aplicação, execute:
 
-    cp -a timtec/settings_local.py.template timtec/settings_local.py
+    cp -a timtec/settings_local.py.template ../settings_production.py
 
-Edite o arquivo `timtec/settings_local.py` e procure pelas seções marcadas com TODO, entenda e preencha os campos faltando. **Sem o preenchimento correto o sistema não irá funcionar corretamente**.
+Edite o arquivo `settings_production.py` e procure pelas seções marcadas com TODO, entenda e preencha os campos faltando. **Sem o preenchimento correto o sistema não irá funcionar corretamente**.
+
+Este arquivo deve ficar fora do repositório para não ser sobrescrito durante a atualização do TIM Tec.
 
 Em seguida, vamos criar o ambiente virtual python e instalar as dependências do python e do nodejs. O comando abaixo automatiza todo este processo, mas deixamos abaixo a opção manual.
 
