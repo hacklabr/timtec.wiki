@@ -5,6 +5,8 @@
 ## Instalação e configuração
 [[Instalação]]
 
+[[Atualização]]
+
 [[Configuração]]
 
 ## Design
