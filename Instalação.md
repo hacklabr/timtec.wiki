@@ -26,6 +26,12 @@ Dentro da home do usuário, primeiro vamos instalar o git e clonar o repositóri
     sudo apt-get install git
     git clone https://github.com/hacklabr/timtec.git
 
+Em seguida, escolha a versão desejada e atualize o código para ela com o comando abaixo. Aqui você encontra uma lista de versões do TIMTec: https://github.com/hacklabr/timtec/releases
+
+    git checkout <tag-da-versão>
+
+Substitua a tag da versão por uma tag do git válida. Ex: `git checkout v3.0.3`
+
 ### Dependências
 Primeiro, vamos instalar as dependências:
 
