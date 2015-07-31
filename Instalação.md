@@ -21,6 +21,7 @@ Caso não exista é possível criá-lo com:
 
     sudo useradd --groups sudo --create-home --password <uma senha de sua preferência> timtec-production
 
+## Obtendo o código
 Dentro da home do usuário, primeiro vamos instalar o git e clonar o repositório
 
     sudo apt-get install git
