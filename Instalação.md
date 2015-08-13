@@ -36,7 +36,7 @@ Se você estiver usando Debian, pode acontecer do sistema criar uma instância d
 
      timtec-production:x:1001:1001::/home/timtec-production:/bin/sh
 
-2) Repare que a linha tem indicação para o terminal sh. Mude para bash e salve o arquivo (use vim, nano ou qualquer editor de sua preferência): 
+2) Repare que a linha tem indicação para o terminal sh. Mude para bash e salve o arquivo com a linha desta maneira (use vim, nano ou qualquer editor de sua preferência): 
 
      timtec-production:x:1001:1001::/home/timtec-production:/bin/bash
 
