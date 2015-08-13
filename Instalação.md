@@ -34,11 +34,15 @@ Se você estiver usando Debian, pode acontecer do sistema criar uma instância d
 
 1. Abra o arquivo /etc/passwd e verifique a linha onde está o usuário timtec-production. Você pode ver uma linha assim: 
 
+
     timtec-production:x:1001:1001::/home/timtec-production:/bin/sh
+
 
 2. Repare que a linha tem indicação para o terminal sh. Mude para bash e salve o arquivo (use vim, nano ou qualquer editor de sua preferência): 
 
+
     timtec-production:x:1001:1001::/home/timtec-production:/bin/bash
+
 
 ## Obtendo o código
 Dentro da home do usuário, primeiro vamos instalar o git e clonar o repositório
