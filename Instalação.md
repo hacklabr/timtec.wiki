@@ -69,9 +69,9 @@ Diferente de todas as outras distribuições, o ubuntu usa o comando node para o
 
 #### Debian
 
-    apt-get curl
-    curl -sL https://deb.nodesource.com/setup | bash -
-    apt-get install nodejs
+    sudo apt-get install curl
+    sudo curl -sL https://deb.nodesource.com/setup | bash -
+    sudo apt-get install nodejs
 
 Mais informações [neste link](https://github.com/joyent/node/wiki/installing-node.js-via-package-manager#debian-and-ubuntu-based-linux-distributions)
 
