@@ -1,5 +1,14 @@
 # Instalação
 
+*Requisitos básicos de instalação:*
+
+* Sistema operacional linux: Debian (>= 7.7) ou Ubuntu (14.04);
+* Proxy: uwsgi (>= 2.0.7);
+* Web Server: nginx (>= 1.6.2);
+* Interpretador javascript server-side: node.js (>= 0.10.40);
+* Servidor de Banco de Dados: postgresql (>= 9.4);
+* Python Virtual Enviroment: python-virtualenv (>= 1.11.6);
+
 ## Ubuntu 14.04 e Debian 7.7 / 8.0
 Para usar o TIM Tec em produção sugerimos uma arquitetura usando o nginx como servidor web e o [uwsgi](https://uwsgi-docs.readthedocs.org/en/latest/) como proxy.
 
