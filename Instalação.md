@@ -1,6 +1,6 @@
 # Instalação
 
-## Ubuntu 14.04 e Debian 7.7
+## Ubuntu 14.04 e Debian 7.7 / 8.0
 Para usar o TIM Tec em produção sugerimos uma arquitetura usando o nginx como servidor web e o [uwsgi](https://uwsgi-docs.readthedocs.org/en/latest/) como proxy.
 
 Na pasta scripts, há um shell script que executa exatamente os passos a seguir. Se tiver pressa, olhe os scripts bootstrap-ubuntu.sh e production-ubuntu.sh.
