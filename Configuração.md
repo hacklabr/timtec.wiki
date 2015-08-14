@@ -52,6 +52,12 @@ A Variável [ALLOWED_HOSTS](https://docs.djangoproject.com/en/1.6/ref/settings/#
     '.timtec.com.br',
 ]`
 
+Se você estiver rodando a aplicação numa rede local e quiser que todos os ips da rede possam acessar a aplicação, pode colocar isto: 
+
+`ALLOWED_HOSTS = ["*",
+]`
+
+
 ## Configurações de email
 
 Definidas principalmente pela variável [EMAIL_BACKEND](https://docs.djangoproject.com/en/1.6/ref/settings/#email-backend). Verifique a documentação do django sobre envio de emails para maiores detalhes: https://docs.djangoproject.com/en/1.6/topics/email/#email-backends
