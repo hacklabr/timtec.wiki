@@ -118,16 +118,32 @@ Instale o servidor web (nginx) e o servidor de aplicação (uwsgi):
 
     sudo apt-get install -y nginx uwsgi uwsgi-plugin-python
 
-Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade (os comando abaixo pressupões que você está no diretórios do timtec, ex: /home/timtec-production/timtec):
+Na pasta timtec/scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade:
 
-    sudo cp scripts/conf/timtec-production.ini /etc/uwsgi/apps-available/
+    sudo cp ~/timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available
+
+Crie um link simbólico de apps-available para apps-anable:
+
     sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
+
+Inicie o serviço do servidor de aplicação:
+
     sudo service uwsgi start
 
-    sudo cp scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
+Copie os scritps de configuração da instância timtec-production para os sites available do nginx:
+
+    sudo cp ~/timtec/scripts/conf/nginx-timtec-production /etc/nginx/sites-available/timtec-production
+
+Crie link simbólico do projeto de sites-available para sites-enable: 
+
     sudo ln -s /etc/nginx/sites-available/timtec-production /etc/nginx/sites-enabled/timtec-production
-    # Apague o arquivo de configuração padrão do nginx
+
+Remova o arquivo de configuração padrão do nginx para não haver conflito:
+
     sudo rm /etc/nginx/sites-enabled/default
+
+Faça um reload do nginx para se certificar que ele está rodando corretamente: 
+
     sudo nginx -s reload
     # se o nginx não estiver rodando, execute: sudo service nginx start
 
