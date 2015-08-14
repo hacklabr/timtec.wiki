@@ -1,6 +1,4 @@
-# Instalação
-
-*Requisitos básicos de instalação:*
+### Requisitos básicos de instalação
 
 * Sistema operacional linux: Debian (>= 7.7) ou Ubuntu (14.04);
 * Proxy: uwsgi (>= 2.0.7);
@@ -9,7 +7,7 @@
 * Servidor de Banco de Dados: postgresql (>= 9.2);
 * Python language package: python (= 2.7 ou < 3);
 
-## Ubuntu 14.04 e Debian 7.7 / 8.0
+### Ubuntu 14.04 e Debian 7.7 / 8.0
 Para usar o TIM Tec em produção sugerimos uma arquitetura usando o nginx como servidor web e o [uwsgi](https://uwsgi-docs.readthedocs.org/en/latest/) como proxy.
 
 Na pasta scripts, há um shell script que executa exatamente os passos a seguir. Se tiver pressa, olhe os scripts bootstrap-ubuntu.sh e production-ubuntu.sh.
@@ -40,7 +38,7 @@ Se você estiver usando Debian, pode acontecer do sistema criar uma instância d
 
      timtec-production:x:1001:1001::/home/timtec-production:/bin/bash
 
-## Obtendo o código
+### Obtendo o código
 Dentro da home do usuário, primeiro vamos instalar o git e clonar o repositório
 
     sudo apt-get install git
