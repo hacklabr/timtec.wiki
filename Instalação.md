@@ -113,6 +113,9 @@ Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem o
    
 
 ### Servidor web e de aplicação
+
+Instale o servidor web (nginx) e o servidor de aplicação (uwsgi):
+
     sudo apt-get install -y nginx uwsgi uwsgi-plugin-python
 
 Na pasta scripts/conf temos exemplo de arquivos de configuração. Copie os mesmos para seus locais e edite-os confore sua necessidade (os comando abaixo pressupões que você está no diretórios do timtec, ex: /home/timtec-production/timtec):
