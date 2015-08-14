@@ -4,7 +4,7 @@
 
 Crie um super usuário para a aplicação: 
 
-'./manage.py createsuperuser' 
+`./manage.py createsuperuser`
 
 Se for necessário trocar a senha: 
 
