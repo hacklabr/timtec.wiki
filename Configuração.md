@@ -1,15 +1,18 @@
 # Configuração
 
 ## Dados iniciais
-Para carregar os dados inicias, com o ambiente virtual ativado e no diretório raiz da aplicação, execute:
 
-`./manage.py loaddata initial`
+Crie um super usuário para a aplicação: 
 
-Em seguida, para definir a senha do administrador, execute:
+'./manage.py createsuperuser' 
+
+Se for necessário trocar a senha: 
 
 `./manage.py changepassword admin`
 
-Feito isso, você poderá acessar a [interface admin do django](https://docs.djangoproject.com/en/1.6/ref/contrib/admin/) pelo endereço <domínio>/django/admin
+Feito isso, você poderá acessar a [interface admin do django](https://docs.djangoproject.com/en/1.6/ref/contrib/admin/) pelo endereço <domínio>/django/admin. Exemplo (no browser): 
+
+'http://sua-url//django/admin'
 
 ## Variáveis
 
