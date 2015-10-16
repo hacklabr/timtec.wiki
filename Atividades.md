@@ -99,6 +99,20 @@ simplechoice
 //expected
 3
 
+## Texto Markdown
+//type
+markdown
+
+
+//data
+{
+  "data":"oi mundo"
+}
+
+
+//expected
+[]
+
 ## Editor HTML5
 //type
 html5
