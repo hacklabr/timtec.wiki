@@ -84,6 +84,17 @@ Edite o arquivo `settings_production.py` e procure pelas seções marcadas com T
 
 Este arquivo deve ficar fora do repositório para não ser sobrescrito durante a atualização do TIM Tec.
 
+Observe os caminhos dos arquivos estáticos (variáveis STATIC_ROOT e MEDIA_ROOT). Por padrão, temos os valores abaixo:
+
+    MEDIA_ROOT = "/home/timtec-production/webfiles/media/"
+    STATIC_ROOT = "/home/timtec-production/webfiles/static/"
+
+Crie estes diretórios se for manter estes caminhos:
+
+    mkdir /home/timtec-production/webfiles/
+    mkdir /home/timtec-production/webfiles/media/
+    mkdir /home/timtec-production/webfiles/static/
+
 Em seguida, vamos criar o ambiente virtual python e instalar as dependências do python e do nodejs. O comando abaixo automatiza todo este processo, mas deixamos abaixo a opção manual.
 
     make create-production
