@@ -2,13 +2,16 @@
 
 ## Dados iniciais
 
-Crie um super usuário para a aplicação: 
+1 - Ative o enviromento do Django: 
+  source /home/timtec-production/env/bin/active
 
-`./manage.py createsuperuser`
+2 - Crie um super usuário para a aplicação: 
+
+`~/./timtec/manage.py createsuperuser`
 
 Se for necessário trocar a senha: 
 
-`./manage.py changepassword admin`
+`~/./timtec/manage.py changepassword admin`
 
 Feito isso, você poderá acessar a [interface admin do django](https://docs.djangoproject.com/en/1.6/ref/contrib/admin/) pelo endereço <domínio>/django/admin. Exemplo (no browser): 
 
