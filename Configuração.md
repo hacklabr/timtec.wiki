@@ -9,7 +9,7 @@
 
 `~/./timtec/manage.py createsuperuser`
 
-Se for necessário trocar a senha: 
+3 - Se for necessário trocar a senha: 
 
 `~/./timtec/manage.py changepassword admin`
 
