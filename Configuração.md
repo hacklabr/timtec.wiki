@@ -2,8 +2,8 @@
 
 ## Dados iniciais
 
-1 - Ative o enviromento do Django: 
-  source /home/timtec-production/env/bin/active
+1 - Ative o enviroment do Django: 
+  `source /home/timtec-production/env/bin/activate`
 
 2 - Crie um super usuário para a aplicação: 
 
