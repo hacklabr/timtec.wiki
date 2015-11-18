@@ -2,7 +2,7 @@
 
 ## Dados iniciais
 
-1 - Ative o enviroment do Django: 
+1 - Ative o environment do Django: 
 
   `source /home/timtec-production/env/bin/activate`
 
