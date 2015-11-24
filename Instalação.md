@@ -159,7 +159,7 @@ Em seguida, edite o arquivo de configuração do nginx e do django para colocar 
 
 Depois de alterar o arquivo settings_production.py, no diretório da aplicação:
 
-    make update-production
+    make create-production
 
 No caso do nginx, após alterar os arquivos de configuração, você deve executar:
 
