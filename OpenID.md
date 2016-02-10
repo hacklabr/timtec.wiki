@@ -17,6 +17,10 @@ Supondo que essa instância esteja no endereço *http://meu-moodle.com*, teremos
 Com a URL do OpenID podemos adicionar uma entrada em `settings_local.py`, da seguinte forma:
 
 ```python
+#
+# restante do settings_local.py
+#
+
 SOCIALACCOUNT_PROVIDERS['openid'] = {
         'SERVERS': [
             {
@@ -27,3 +31,17 @@ SOCIALACCOUNT_PROVIDERS['openid'] = {
         ]
     }
 ```
+
+O fluxo ficará como o seguinte:
+
+1. O usuário anônimo chega a tela inicial
+2. Escolha se atenticar pelo Moodle
+3. O usuário será direcionado ao site com o Moodle
+4. Se o usuário estiver autenticado ele deve concordar em ceder suas informações básicas ao Titmec
+5. O usuário é então direcionado de volta ao site do timtec, onde já estará logado.
+
+## Referências
+
+[1] - https://www.turnkeylinux.org/moodle
+[2] - https://github.com/pennersr/django-allauth
+[3] - https://moodle.org/plugins/local_openid_idp
