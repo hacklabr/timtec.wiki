@@ -19,8 +19,15 @@ Caso o usuário exista, o comando acima deve retornar uma linha semelhante a seg
 
 Caso não exista é possível criá-lo com:
 
-    sudo useradd --groups sudo --create-home --password <uma senha de sua preferência> timtec-production
+```
+$ sudo useradd --groups sudo --create-home timtec-production
+```
 
+Depois mude a senha: 
+
+```
+$ sudo passwd timtec-production
+```
 Se você estiver usando Debian, pode acontecer do sistema criar uma instância do novo usuário com acesso a um terminal sh. Se você quiser usar o bash (terminal mais completo e com mais funcionalidades), você pode alterar essa informação no arquivo de configuração de usuários. Proceda da seguinte maneira: 
 
 1) Abra o arquivo /etc/passwd e verifique a linha onde está o usuário timtec-production. Você pode ver uma linha assim:    
