@@ -111,8 +111,13 @@ O script pode pedir a senha do usuário timtec-production por conta do sudo. Se 
 ### Criando ambiente virtual manualmente (opcional, use este ou o make create-production)
 Em seguida, vamos criar o ambiente virtual python:
 
-    virtualenv /home/timtec-production/env
-    source /home/timtec-production/env/bin/activate
+    $ virtualenv /home/NOME-DO-SEU-USUARIO-OU-DIRETORIO/env
+    & source /home/NOME-DO-SEU-USUARIO-OU-DIRETORIO/env/bin/activate
+
+Se você estiver seguindo a documentação, você pode deverá dar o comando da seguinte maneira: 
+
+    $ virtualenv /home/timtec-production/env
+    $ source /home/timtec-production/env/bin/activate
 
 Agora vamos instalar as dependências:
 
