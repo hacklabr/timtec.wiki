@@ -1,4 +1,4 @@
-# Configuração
+# Configurações da ferramenta
 
 ## Dados iniciais
 
