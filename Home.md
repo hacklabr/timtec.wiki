@@ -2,12 +2,12 @@
 
 [English version](Home-en)
 
-## Instalação e configuração
+## Instalação e configurações
 [[Instalação]]
 
 [[Atualização]]
 
-[[Configuração]]
+[[Configurações]]
 
 ## Design
 
