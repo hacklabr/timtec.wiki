@@ -1,5 +1,3 @@
-# Configurações da ferramenta
-
 ## Dados iniciais
 
 1 - Ative o environment do Django: 
