@@ -80,3 +80,23 @@ Veja como obter a chave da api do youtube neste link: https://developers.google.
 Após obter a chave, defina a configuração:
 
 `YOUTUBE_API_KEY = 'sua_chave_api_youtube'`
+
+## Configurando conexão com Moodle
+
+O Mooc TIM Tec pode fazer login a partir de uma integração com base de usuários Moodle. Como proceder? 
+
+1 - Certifique-se de que seu ambiente Moodle tem serviço de OpenID provider ativo e operando. Este plugin provê esse tipo de acesso: https://moodle.org/plugins/local_openid_idp 
+
+2 - No arquivo settings_local.py, acrescente as seguintes linhas: 
+```
+SOCIALACCOUNT_PROVIDERS['openid'] = {
+        'SERVERS': [
+            {
+                'id': 'moodle',
+                'name': 'Moodle',
+                'openid_url': 'http://ENDERECO-URL-DO-AMBIENTE-MOODLE/local/openid_idp',
+            },
+        ]
+    }
+
+```
