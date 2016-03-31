@@ -15,9 +15,9 @@ Onde o NOME-DA-VERSAO deve ser substítuido pela tag da versão desejada. Exempl
 
 Se estiver atualizando de uma versão inferior à 3.0.9, instale o phantomjs. Se estiver em dúvida, execute novamente o comando abaixo.
 
-'''
+```
 $ apt-get install -y phantomjs
-'''
+```
 
 Feito isso, [ative o ambiente virtual python](https://github.com/hacklabr/timtec/wiki/Instala%C3%A7%C3%A3o#criando-ambiente-virtual-manualmente-opcional-use-este-ou-o-make-create-production) e em seguida faça:
 
