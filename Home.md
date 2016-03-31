@@ -7,7 +7,7 @@
 
 [[Atualização]]
 
-[[Configurações Versão 3.0.10 e inferiores]]
+[[Configurações (Versão 3.0.10 e inferiores)]]
 
 [[Configurações]]
 
