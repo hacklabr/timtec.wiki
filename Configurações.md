@@ -18,11 +18,11 @@ Feito isso, você poderá acessar a [interface admin do django](https://docs.dja
 
 ## Variáveis
 
-A configuração se dá basicamente usando as variáveis definidas no módulo [settings do django](https://docs.djangoproject.com/en/1.6/ref/settings/). No caso do TIM Tec, temos um arquivo settings_production.py que fica fora do repositório, para que ele não seja sobrescrito quando a plataforma for atualizada. Isolamos neste módulo python as variáveis relevantes de configuração, pois o módulo settings define várias questões sobre o projeto django, como as apps django usadas.
+A configuração se dá basicamente usando as variáveis definidas no módulo [settings do django](https://docs.djangoproject.com/en/1.8/ref/settings/). No caso do TIM Tec, temos o arquivo settings_local.py que é ignorado pelas atualizações do git. Isolamos neste módulo python as variáveis relevantes de configuração, pois o módulo settings define várias questões sobre o projeto django, como as apps django usadas.
 
-Após realizar qualquer alteração neste arquivo settings_production.py, você deve executar o comando abaixo na raiz do repositório, com o ambiente virtual ativado, para que as mudanças tenham efeito:
+Após realizar qualquer alteração neste arquivo settings_local.py, você deve executar o comando abaixo na home do usuário, para que as mudanças tenham efeito:
 
-`make update-production`
+`touch wsgi-reload`
 
 Se você for um usuário avançado, o arquivo settings.py que contém a maioria das definições sobre a plataforma fica em timtec/settings.py a partir da raiz do repositório.
 
