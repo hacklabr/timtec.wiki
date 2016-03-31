@@ -69,8 +69,8 @@ Definidas principalmente pela variável [EMAIL_BACKEND](https://docs.djangoproje
 
 Caso a configuração de email esteja incorreta, ocorrerá um erro durante a criação de usuário.
 
-## Upload de arquivos
-No arquivo  /etc/nginx/sites-available/NOME-DO-SITE.conf o parâmetro client_max_body_size deve ter seu limite aumentado caso o ambiente precise receber arquivos de tamanhos acima de 4Mega. 
+## Upload de arquivos - NGINX
+No arquivo **/etc/nginx/sites-available/NOME-DO-SITE.conf** o parâmetro **client_max_body_size** deve ter seu limite aumentado caso o ambiente precise receber arquivos de tamanhos acima de 4Mega. Normalmente **client_max_body_size 60m;** resolve para a importação do cursos já disponibilizados na Plataforma TIMTec.
 
 ## Configuração da chave da api do youtube
 A chave da api do youtube serve para acessar informações sobre o Vídeo durante a criação das Unidades e do vídeo de introdução do curso.
@@ -88,4 +88,3 @@ Ver sessão [[Autenticando no Timtec com OpenID do Moodle]]
 ## Configurando integração com Facebook
 
 pendente
-
