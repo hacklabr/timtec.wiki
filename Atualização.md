@@ -25,5 +25,5 @@ Feito isso, [ative o ambiente virtual python](https://github.com/hacklabr/timtec
 
 Feito isso, o software estará atualizado.
 
-Fique atento se a nova versão não possui necessidade de alguma configuração adicional. A [versão 3.0.2](https://github.com/hacklabr/timtec/releases/tag/v3.0.2), por exemplo, exige que seja [configurado a variável YOUTUBE_API_KEY](https://github.com/hacklabr/timtec/wiki/Configura%C3%A7%C3%A3o#configura%C3%A7%C3%A3o-da-chave-da-api-do-youtube)
+Fique atento se a nova versão não possui necessidade de alguma configuração adicional. A partir da [versão 3.0.2](https://github.com/hacklabr/timtec/releases/tag/v3.0.2), por exemplo, é necessário que seja [configurado a variável YOUTUBE_API_KEY](https://github.com/hacklabr/timtec/wiki/Configura%C3%A7%C3%A3o#configura%C3%A7%C3%A3o-da-chave-da-api-do-youtube)
 
