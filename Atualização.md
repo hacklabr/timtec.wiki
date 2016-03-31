@@ -15,7 +15,7 @@ Onde o NOME-DA-VERSAO deve ser substítuido pela tag da versão desejada. Exempl
 
 Feito isso, [ative o ambiente virtual python](https://github.com/hacklabr/timtec/wiki/Instala%C3%A7%C3%A3o#criando-ambiente-virtual-manualmente-opcional-use-este-ou-o-make-create-production) e em seguida faça:
 
-`$ make update-production`
+`$ make update`
 
 Feito isso, o software estará atualizado.
 
