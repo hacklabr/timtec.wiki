@@ -8,9 +8,12 @@ Se estiver em dúvida, execute novamente o comando abaixo.
 $ apt-get install -y phantomjs
 ```
 
-## Mova o arquivo 
+## Renomeie o arquivo settings_production.py para settings_local.py
 
-mv timtec/settings_production.py timtec/settings_local.py
+Na raíz do repositório, faça:
+```
+$ mv timtec/settings_production.py timtec/settings_local.py
+```
 
 ## Proceda com o procedimento de atualização normal
 
