@@ -1,31 +1,20 @@
 # Atualizando o TIMTec para uma nova versão
 
-## Se estiver atualizando de uma versão inferior à 3.0.9, instale o phantomjs. Se estiver em dúvida, execute novamente o comando abaixo.
+## Instale o phantomjs
+
+Se estiver em dúvida, execute novamente o comando abaixo.
 
 ```
 $ apt-get install -y phantomjs
 ```
 
-Em seguida, mova o arquivo 
+## Mova o arquivo 
 
-As versões do TIMTec estão disponíveis aqui: https://github.com/hacklabr/timtec/releases
+mv timtec/settings_production.py timtec/settings_local.py
 
-Cada versão do TIMTec é uma tag no repositório git.
+## Proceda com o procedimento de atualização normal
 
-O primeiro passo é atualizar o código. Dentro da raiz do repositório, com o usuário criado para instalação do software, execute:
-
-```
-$ git pull
-$ git checkout NOME-DA-VERSAO
-```
-
-Onde o NOME-DA-VERSAO deve ser substítuido pela tag da versão desejada. Exemplos: `git checkout v3.1.1`.
-
-Feito isso, [ative o ambiente virtual python](https://github.com/hacklabr/timtec/wiki/Instala%C3%A7%C3%A3o#criando-ambiente-virtual-manualmente-opcional-use-este-ou-o-make-create-production) e em seguida faça:
-
-`$ make update
-
-Feito isso, o software estará atualizado.
+Siga os passos descritos na [[Atualização]].
 
 Fique atento se a nova versão não possui necessidade de alguma configuração adicional. A partir da [versão 3.0.2](https://github.com/hacklabr/timtec/releases/tag/v3.0.2), por exemplo, é necessário que seja [configurado a variável YOUTUBE_API_KEY](https://github.com/hacklabr/timtec/wiki/Configura%C3%A7%C3%A3o#configura%C3%A7%C3%A3o-da-chave-da-api-do-youtube)
 
