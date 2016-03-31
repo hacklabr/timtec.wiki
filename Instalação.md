@@ -83,30 +83,11 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
 
 ### Ambiente virtual python e dependências de javascript
 
-Crie um arquivo de configuração local. Na raiz da aplicação, execute:
-
-    $ cp -a timtec/settings_local.py.template ../settings_production.py
-
-Edite o arquivo `settings_production.py` e procure pelas seções marcadas com TODO, entenda e preencha os campos faltando. **Sem o preenchimento correto o sistema não irá funcionar corretamente**.
-
-Este arquivo deve ficar fora do repositório para não ser sobrescrito durante a atualização do TIM Tec.
-
-Observe os caminhos dos arquivos estáticos (variáveis STATIC_ROOT e MEDIA_ROOT). Por padrão, temos os valores abaixo:
-
-    MEDIA_ROOT = "/home/timtec-production/webfiles/media/"
-    STATIC_ROOT = "/home/timtec-production/webfiles/static/"
-
-Crie estes diretórios se for manter estes caminhos:
-
-    $ mkdir /home/timtec-production/webfiles/
-    $ mkdir /home/timtec-production/webfiles/media/
-    $ mkdir /home/timtec-production/webfiles/static/
-
 Em seguida, vamos criar o ambiente virtual python e instalar as dependências do python e do nodejs. O comando abaixo automatiza todo este processo, mas deixamos abaixo a opção manual.
 
-    $ make create-production
+    $ make install
 
-O script pode pedir a senha do usuário timtec-production por conta do sudo. Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem ocorrer devido a problemas com a internet.
+Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem ocorrer devido a problemas com a internet.
 
 ### Criando ambiente virtual manualmente (opcional, use este ou o make create-production)
 Em seguida, vamos criar o ambiente virtual python:
@@ -122,12 +103,10 @@ Se você estiver seguindo a documentação, você pode deverá dar o comando da 
 Agora vamos instalar as dependências:
 
     cd timtec
-    make
+    make install
 
-O script pode pedir a senha do usuário timtec-production.
 Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem ocorrer devido a problemas com a internet.
-
-   
+  
 
 ### Servidor web e de aplicação
 
@@ -167,12 +146,8 @@ Obs: se o nginx não estiver rodando, execute:
 
    $ sudo service nginx start
 
-Em seguida, edite o arquivo de configuração do nginx e do django para colocar seu domínio. No caso do arquivo do django, você deve editar o arquivo /home/timtec-production/settings_production.py, procurar a variável ALLOWED_HOSTS e definir lá seu domínio. Somente os domínios listados nesta variável conseguirão acessar a aplicação django (se quiser acessar local, é preciso adicionar o localhost nesta variável).
+Em seguida, edite o arquivo de configuração do nginx para colocar seu domínio. 
 
-Depois de alterar o arquivo settings_production.py, no diretório da aplicação:
-```
-$ make create-production
-$ sudo nginx -s reload
-$ sudo service uwsgi stop
-$ sudo service uwsgi start
-```
+A instalação não terminou ainda! Precisamos criar o usuário inicial, configurar o domínio do django, o envio de email e a API do youtube.
+
+
