@@ -1,4 +1,4 @@
-## Comandos importantes para alterações
+## Comandos importantes pós alterações
 
 Quando fizer alterações, muitas vezes é importante reiniciar os principais serviços em uso. Tenha isso em mente toda vez que fizer alterações nos parâmetros da aplicação. 
 
@@ -105,6 +105,19 @@ Após obter a chave, defina a configuração:
 
 ## Configurando conexão com Moodle
 Ver sessão [[Autenticando no Timtec com OpenID do Moodle]] 
+
+## Verificando Logs
+Caso a aplicação apresente erros e/ou inconsistências, talvez seja importante verificar os logs. 
+
+Log Nginx
+```
+$ sudo nano /var/log/nginx/production.timtec.com.br.error.log
+```
+
+Log UWSGI
+```
+$ sudo nano /var/log/uwsgi/app/timtec-production.log
+```
 
 ## Configurando integração com Facebook
 
