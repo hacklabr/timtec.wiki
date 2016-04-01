@@ -56,8 +56,10 @@ Substitua a tag da versão por uma tag do git válida. Ex: `git checkout v3.0.3`
 ### Dependências
 Primeiro, vamos instalar as dependências:
 
-    sudo apt-get update
-    sudo apt-get install -y git libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv phantomjs
+```
+$ sudo apt-get update
+$ sudo apt-get install -y libpq-dev libjpeg-dev libpng12-dev build-essential python-dev gettext python-virtualenv phantomjs
+```
 
 ### Instalando o nodejs
 
