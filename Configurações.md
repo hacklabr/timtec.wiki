@@ -1,3 +1,24 @@
+## Comandos importantes para alterações
+
+Quando fizer alterações, muitas vezes é importante reiniciar os principais serviços em uso. Tenha isso em mente toda vez que fizer alterações nos parâmetros da aplicação. 
+
+Reiniciando o NGINX
+```
+$ sudo nginx -s reload
+```
+
+Reiniciando o UWSGI
+```
+$ sudo service uwsgi stop
+$ sudo service uwsgi start
+```
+
+Dando update na aplicação
+```
+$ cd ~/timtec
+$ make update
+```
+
 ## Dados iniciais
 
 1 - Ative o environment do Django: 
