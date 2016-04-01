@@ -89,7 +89,10 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
 
 Em seguida, vamos criar o ambiente virtual python e instalar as dependências do python e do nodejs. O comando abaixo automatiza todo este processo, mas deixamos abaixo a opção manual.
 
-    $ make install
+```
+$ cd ~/timtec
+$ make install
+```
 
 Se ocorrer algum erro, tente rodar o comando make novamente, pois falhas podem ocorrer devido a problemas com a internet.
 
