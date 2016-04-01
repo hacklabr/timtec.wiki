@@ -112,6 +112,7 @@ Caso a aplicação apresente erros e/ou inconsistências, talvez seja importante
 Log Nginx
 ```
 $ sudo nano /var/log/nginx/production.timtec.com.br.error.log
+$ sudo nano /var/log/nginx/production.timtec.com.br.access.log
 ```
 
 Log UWSGI
