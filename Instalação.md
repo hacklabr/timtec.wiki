@@ -125,7 +125,7 @@ Na pasta timtec/scripts/conf temos exemplo de arquivos de configuração. Copie 
 
     $ sudo cp ~/timtec/scripts/conf/timtec-production.ini /etc/uwsgi/apps-available
 
-Crie um link simbólico de apps-available para apps-anable:
+Crie um link simbólico de apps-available para apps-enable:
 
     $ sudo ln -s /etc/uwsgi/apps-available/timtec-production.ini /etc/uwsgi/apps-enabled/timtec-production.ini
 
