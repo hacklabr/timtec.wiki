@@ -3,10 +3,10 @@
 
 ## Obtendo o timtec
 ```
-mkdir -p ~/devel
-cd devel
-git clone git@github.com:hacklabr/timtec.git
-cd timtec
+$ mkdir -p ~/devel
+$ cd devel
+$ git clone git@github.com:hacklabr/timtec.git
+$ cd timtec
 ```
 
 
