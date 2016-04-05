@@ -15,6 +15,15 @@ Atente para o modelo deste arquivo aqui [settings_local.py](https://github.com/h
 
 Quando fizer alterações, muitas vezes é importante reiniciar os principais serviços em uso. Tenha isso em mente toda vez que fizer alterações nos parâmetros da aplicação. 
 
+
+#### Dando update na aplicação
+Toda vez que dados forem mudados no arquivo de parametrização da aplicação, o update do Django tem de ser acionado. 
+
+```
+$ cd ~/timtec
+$ make update
+```
+
 #### Reiniciando o NGINX
 ```
 $ sudo nginx -s reload
@@ -24,14 +33,6 @@ $ sudo nginx -s reload
 ```
 $ sudo service uwsgi stop
 $ sudo service uwsgi start
-```
-
-#### Dando update na aplicação
-Toda vez que dados forem mudados no arquivo de parametrização da aplicação, o update do Django tem de ser acionado. 
-
-```
-$ cd ~/timtec
-$ make update
 ```
 
 ## Criando um super usuário
