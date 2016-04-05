@@ -1,25 +1,39 @@
+## Settings Local
+Dentro da aplicação há um importante arquivo chamado settings_local.py que contém os principais parâmetros da ferramenta. Nele você deve: inserir a url que estará ativa em seu domínio, inserir sua chave de API do Youtube, conectar integração com Moodle, entre outros detalhes importantes. 
+
+Este arquivo, depois da instalação seguida conforme o manual, estará dentro da pasta /timtec/timtec. Veja uma possibilidade de edição do mesmo:
+
+```
+$ vi ~/timtec/timtec/settings_local.py
+```
+
+Atente para o modelo deste arquivo aqui (settings_local.py)[https://github.com/hacklabr/timtec/blob/master/timtec/settings_local.py.template].
+
+
 ## Comandos importantes pós alterações
 
 Quando fizer alterações, muitas vezes é importante reiniciar os principais serviços em uso. Tenha isso em mente toda vez que fizer alterações nos parâmetros da aplicação. 
 
-Reiniciando o NGINX
+### Reiniciando o NGINX
 ```
 $ sudo nginx -s reload
 ```
 
-Reiniciando o UWSGI
+### Reiniciando o UWSGI
 ```
 $ sudo service uwsgi stop
 $ sudo service uwsgi start
 ```
 
-Dando update na aplicação
+### Dando update na aplicação
+Toda vez que dados forem mudados no arquivo de parametrização da aplicação, o update do Django tem de ser acionado. 
+
 ```
 $ cd ~/timtec
 $ make update
 ```
 
-## Dados iniciais
+## Criando um super usuário
 
 1 - Ative o environment do Django: 
 
