@@ -47,7 +47,7 @@ $ sudo service uwsgi start
 
 3 - Se for necessário trocar a senha: 
 
-`~/./timtec/manage.py changepassword admin`
+`~/./timtec/manage.py changepassword LOGIN-DO-USUARIO`
 
 Feito isso, você poderá acessar a [interface admin do django](https://docs.djangoproject.com/en/1.6/ref/contrib/admin/) pelo endereço <domínio>/django/admin. Exemplo (no browser): 
 
