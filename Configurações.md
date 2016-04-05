@@ -7,8 +7,7 @@ Este arquivo, depois da instalação seguida conforme o manual, estará dentro d
 $ vi ~/timtec/timtec/settings_local.py
 ```
 
-Atente para o modelo deste arquivo aqui (settings_local.py)[https://github.com/hacklabr/timtec/blob/master/timtec/settings_local.py.template].
-
+Atente para o modelo deste arquivo aqui [settings_local.py](https://github.com/hacklabr/timtec/blob/master/timtec/settings_local.py.template).
 
 ## Comandos importantes pós alterações
 
