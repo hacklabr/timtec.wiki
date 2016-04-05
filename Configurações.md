@@ -9,22 +9,24 @@ $ vi ~/timtec/timtec/settings_local.py
 
 Atente para o modelo deste arquivo aqui [settings_local.py](https://github.com/hacklabr/timtec/blob/master/timtec/settings_local.py.template).
 
+É importante que, depois de editado, você rode os comandos pós-alterações abaixo. 
+
 ## Comandos importantes pós alterações
 
 Quando fizer alterações, muitas vezes é importante reiniciar os principais serviços em uso. Tenha isso em mente toda vez que fizer alterações nos parâmetros da aplicação. 
 
-### Reiniciando o NGINX
+#### Reiniciando o NGINX
 ```
 $ sudo nginx -s reload
 ```
 
-### Reiniciando o UWSGI
+#### Reiniciando o UWSGI
 ```
 $ sudo service uwsgi stop
 $ sudo service uwsgi start
 ```
 
-### Dando update na aplicação
+#### Dando update na aplicação
 Toda vez que dados forem mudados no arquivo de parametrização da aplicação, o update do Django tem de ser acionado. 
 
 ```
