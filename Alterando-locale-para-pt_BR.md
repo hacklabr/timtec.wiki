@@ -54,10 +54,10 @@ LC_ALL=
 ## Modifique o template do postgres
 
 1 - Como root, mude para o usuário `postgres` e entre no terminal `psql`
-
+```
 # su postgres
 $ psql
-
+```
 2 - Como console `psql`, altere o `template1` dando update na base `pg_database`:
 ```
 # update pg_database set datcollate = 'pt_BR.UTF-8', datctype = 'pt_BR.UTF-8' where datname='template1';
