@@ -85,6 +85,8 @@ Recomendamos o postgreSQL, mas o django suporta outros bancos de dados relaciona
     $ sudo su - postgres -c "createuser -d timtec-production"
     $ createdb --encoding "UTF-8" --locale "pt_BR.UTF-8" timtec-production
 
+obs: caso ocorra algum problema relacionado a locale faltante no sistema, [veja como alterar o locale para pt_BR](https://github.com/hacklabr/timtec/wiki/Alterando-locale-para-pt_BR). 
+
 ### Ambiente virtual python e dependências de javascript
 
 Em seguida, vamos criar o ambiente virtual python e instalar as dependências do python e do nodejs. O comando abaixo automatiza todo este processo, mas deixamos abaixo a opção manual.
